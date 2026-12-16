@@ -9,7 +9,7 @@
   },
   "hostRequirements": { "cpus": 4, "memory": "16gb", "storage": "32gb" },
   "postCreateCommand": "bash .devcontainer/setup.sh",
-  "postStartCommand": "bash .devcontainer/start.sh",
+  "postAttachCommand": "bash .devcontainer/start.sh",
   "forwardPorts": [8765],
   "portsAttributes": {
     "8765": { "label": "openVGCengine", "onAutoForward": "notify" }

@@ -1,9 +1,19 @@
 #!/usr/bin/env bash
-# Starts the web app each time the Codespace starts. --lan lets it answer at the Codespace's
-# forwarded address; the port stays private (only your GitHub account can open it).
+# Starts the web app whenever the Codespace is opened (postAttachCommand). It runs in the
+# foreground, in the terminal VS Code opens for it, so it stays up and any error shows there
+# and in .cache/server.log. A background start from postStartCommand was killed silently.
+# --lan lets it answer at the Codespace's forwarded address; the port stays private
+# (only your GitHub account can open it).
 cd "$(dirname "$0")/.."
-[ -f .venv/bin/activate ] || exit 0
+if [ ! -f .venv/bin/activate ]; then
+  echo "openVGCengine isn't built yet: run  bash .devcontainer/setup.sh"
+  exit 0
+fi
+if curl -s -o /dev/null --max-time 2 http://127.0.0.1:8765/; then
+  echo "openVGCengine is already running on port 8765."
+  exit 0
+fi
 mkdir -p .cache
 . .venv/bin/activate
-pkill -f "suite/web/server.py" 2>/dev/null || true
-setsid nohup python suite/web/server.py --lan --device cpu > .cache/server.log 2>&1 < /dev/null &
+echo "Starting openVGCengine on port 8765 (log: .cache/server.log)..."
+python -u suite/web/server.py --lan --device cpu 2>&1 | tee .cache/server.log
