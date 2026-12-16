@@ -9,3 +9,4 @@ runtime/
 sprites/
 replays/
 trainer/runs/
+.cache/
