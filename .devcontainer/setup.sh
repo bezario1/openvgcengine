@@ -24,7 +24,9 @@ pip install -q -r requirements/app.txt -r requirements/dev.txt
 
 log "Engine"
 command -v rustup >/dev/null || { curl -sSf https://sh.rustup.rs | sh -s -- -y --default-toolchain none; }
-. "$HOME/.cargo/env"
+# The devcontainer Rust feature puts cargo in /usr/local/cargo; a rustup install puts it in ~/.cargo.
+[ -f "$HOME/.cargo/env" ] && . "$HOME/.cargo/env"
+export PATH="/usr/local/cargo/bin:$PATH"
 (cd crates/engine-py && maturin build --release -q -o ../../target/wheels)
 pip install -q --force-reinstall target/wheels/vgc_engine-*.whl
 
