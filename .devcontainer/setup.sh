@@ -13,6 +13,10 @@ fi
 git -C vendor/pokemon-showdown fetch -q origin "$PIN" || true
 git -C vendor/pokemon-showdown checkout -q "$PIN"
 (cd vendor/pokemon-showdown && npm ci --omit=dev --silent && node build >/dev/null)
+if [ ! -f trainer/runs/buddy_server/dist/config/formats-showdown.js ]; then
+  log "Buddy's own Showdown server"
+  bash tools/buddy/make_server.sh >/dev/null
+fi
 
 log "Python packages (CPU PyTorch)"
 [ -d .venv ] || python3 -m venv .venv

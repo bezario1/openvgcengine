@@ -70,6 +70,21 @@ APP_SEEN = time.monotonic()
 SHOWDOWN_URL = "http://127.0.0.1:8000" if sys.platform == "darwin" else "http://localhost:8000"
 
 
+def codespace_showdown_url() -> str | None:
+    """The Buddy's Showdown in the official client, from a phone, when this runs in a GitHub Codespace.
+
+    The local Showdown server on :8000 is forwarded as https://<codespace>-8000.<domain>; Showdown's
+    own start page sends that host to <host, encoded>.psim.us, which connects back to it. Port 8000 must
+    be public (.devcontainer/start.sh makes it so), because Safari won't send the GitHub sign-in cookie
+    from psim.us to the Codespace.
+    """
+    name, dom = os.environ.get("CODESPACE_NAME"), os.environ.get("GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN")
+    if not name or not dom:
+        return None
+    host = f"{name}-8000.{dom}".replace("-", "=").replace(".", "-").replace("=", "---")
+    return f"https://{host}.psim.us/"
+
+
 
 
 
@@ -3577,7 +3592,7 @@ class Handler(BaseHTTPRequestHandler):
             d = buddy.page_data(ROOT, who)
         except Exception as e:
             return self._send(f"buddy page error: {type(e).__name__}: {e}", "text/plain; charset=utf-8", 500)
-        return self._page("buddy.html", active="buddy", d=d, msgs=msgs or [], local=self._local())
+        return self._page("buddy.html", active="buddy", d=d, msgs=msgs or [], local=self._local(), phone=codespace_showdown_url())
 
     def _buddy_post(self, action: str) -> None:
         from vgc_suite import buddy
