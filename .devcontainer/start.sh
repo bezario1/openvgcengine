@@ -15,8 +15,8 @@ if curl -s -o /dev/null --max-time 2 http://127.0.0.1:8765/; then
 fi
 mkdir -p .cache
 . .venv/bin/activate
-# Buddy from a phone: the official Showdown client (on psim.us) connects to port 8000, and Safari
-# won't send the GitHub sign-in there, so 8000 must be public. 8765 (this app) stays private.
+# Buddy from a phone: Showdown's client (phone.html, served by the Buddy's server) connects to port
+# 8000, and Safari won't send the GitHub sign-in to its socket, so 8000 must be public. 8765 (this app) stays private.
 if [ -n "${CODESPACE_NAME:-}" ]; then
   if gh codespace ports visibility 8000:public -c "$CODESPACE_NAME" >/dev/null 2>&1; then
     echo "Port 8000 (Buddy's Showdown) is public; 8765 stays private."

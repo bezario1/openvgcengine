@@ -71,18 +71,19 @@ SHOWDOWN_URL = "http://127.0.0.1:8000" if sys.platform == "darwin" else "http://
 
 
 def codespace_showdown_url() -> str | None:
-    """The Buddy's Showdown in the official client, from a phone, when this runs in a GitHub Codespace.
+    """The Buddy's Showdown from a phone, when this runs in a GitHub Codespace.
 
-    The local Showdown server on :8000 is forwarded as https://<codespace>-8000.<domain>; Showdown's
-    own start page sends that host to <host, encoded>.psim.us, which connects back to it. Port 8000 must
-    be public (.devcontainer/start.sh makes it so), because Safari won't send the GitHub sign-in cookie
-    from psim.us to the Codespace.
+    The local Showdown server on :8000 is forwarded as https://<codespace>-8000.<domain>, and serves
+    phone.html (tools/buddy/make_phone_client.py: Showdown's test client, its files from
+    play.pokemonshowdown.com), which connects back to it. Showdown's psim.us link can't be used:
+    the encoded Codespace host is over DNS's 63-character limit. Port 8000 must be public
+    (.devcontainer/start.sh makes it so), because Safari won't send the GitHub sign-in to the socket.
     """
     name, dom = os.environ.get("CODESPACE_NAME"), os.environ.get("GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN")
     if not name or not dom:
         return None
-    host = f"{name}-8000.{dom}".replace("-", "=").replace(".", "-").replace("=", "---")
-    return f"https://{host}.psim.us/"
+    host = f"{name}-8000.{dom}"
+    return f"https://{host}/phone.html?~~{host}:443"
 
 
 

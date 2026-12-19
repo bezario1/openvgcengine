@@ -17,6 +17,8 @@ if [ ! -f trainer/runs/buddy_server/dist/config/formats-showdown.js ]; then
   log "Buddy's own Showdown server"
   bash tools/buddy/make_server.sh >/dev/null
 fi
+log "Buddy's Showdown page for the phone"
+python3 tools/buddy/make_phone_client.py
 
 log "Python packages (CPU PyTorch)"
 [ -d .venv ] || python3 -m venv .venv
