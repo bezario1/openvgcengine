@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Joins scout/out/*.json (one file per own team, from run.py) into scout/results.json."""
+"""Joins scout/out/*.json (one file per job, from run.py) into scout/results.json."""
 import argparse
 import datetime
 import json

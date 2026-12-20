@@ -10,3 +10,6 @@ team-preview advisor (`suite/vgc_suite/cli.py preview`), for the rotom app's Dou
   with the model's win chance for each. The app's daily refresh reads it.
 
 Tests (no model needed): `python scout/tests/test_scout.py`.
+
+Each job saves its answers after every matchup and stops starting new ones at its time budget (`--budget-min`, 320 minutes, under the job's 340-minute limit), so a slow week keeps what it answered.
+Each team's 20 opponents are split over 3 jobs (`--shard I/3`, 18 jobs in all): on 20 Dec 2026 a matchup took about 28 minutes at 96 games (23 to 66), so one job for 20 couldn't finish.
