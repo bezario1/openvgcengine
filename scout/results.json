@@ -1,7 +1,2744 @@
 {
- "updated": "2026-12-20T06:04:46Z",
+ "updated": "2026-12-20T13:34:30Z",
  "week": "2026-12-20",
  "hash": "a9e371cbe2a9",
- "model": "",
- "res": {}
+ "model": "ckpt_75000.pt",
+ "res": {
+  "2129845|t58": {
+   "safest": {
+    "lead": [
+     "Garchomp",
+     "Alcremie"
+    ],
+    "back": [
+     "Kingambit",
+     "Zoroark-Hisui"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Garchomp",
+     "Alcremie"
+    ],
+    "back": [
+     "Kingambit",
+     "Zoroark-Hisui"
+    ]
+   },
+   "win_safest": 0.826,
+   "win_best": 0.826
+  },
+  "2129845|t0": {
+   "safest": {
+    "lead": [
+     "Zoroark-Hisui",
+     "Kingambit"
+    ],
+    "back": [
+     "Charizard",
+     "Farigiraf"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Charizard",
+     "Alcremie"
+    ],
+    "back": [
+     "Zoroark-Hisui",
+     "Kingambit"
+    ]
+   },
+   "win_safest": 0.228,
+   "win_best": 0.468
+  },
+  "2129845|t155": {
+   "safest": {
+    "lead": [
+     "Farigiraf",
+     "Charizard"
+    ],
+    "back": [
+     "Garchomp",
+     "Kingambit"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Zoroark-Hisui",
+     "Charizard"
+    ],
+    "back": [
+     "Garchomp",
+     "Kingambit"
+    ]
+   },
+   "win_safest": 0.225,
+   "win_best": 0.225
+  },
+  "2129845|t17": {
+   "safest": {
+    "lead": [
+     "Charizard",
+     "Zoroark-Hisui"
+    ],
+    "back": [
+     "Garchomp",
+     "Kingambit"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Kingambit",
+     "Zoroark-Hisui"
+    ],
+    "back": [
+     "Garchomp",
+     "Charizard"
+    ]
+   },
+   "win_safest": 0.275,
+   "win_best": 0.406
+  },
+  "2129845|t318": {
+   "safest": {
+    "lead": [
+     "Charizard",
+     "Garchomp"
+    ],
+    "back": [
+     "Farigiraf",
+     "Kingambit"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Charizard",
+     "Garchomp"
+    ],
+    "back": [
+     "Farigiraf",
+     "Kingambit"
+    ]
+   },
+   "win_safest": 0.324,
+   "win_best": 0.324
+  },
+  "2129845|t171": {
+   "safest": {
+    "lead": [
+     "Charizard",
+     "Zoroark-Hisui"
+    ],
+    "back": [
+     "Farigiraf",
+     "Kingambit"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Charizard",
+     "Garchomp"
+    ],
+    "back": [
+     "Farigiraf",
+     "Kingambit"
+    ]
+   },
+   "win_safest": 0.306,
+   "win_best": 0.537
+  },
+  "2129845|t263": {
+   "safest": {
+    "lead": [
+     "Charizard",
+     "Zoroark-Hisui"
+    ],
+    "back": [
+     "Kingambit",
+     "Garchomp"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Kingambit",
+     "Farigiraf"
+    ],
+    "back": [
+     "Charizard",
+     "Garchomp"
+    ]
+   },
+   "win_safest": 0.207,
+   "win_best": 0.307
+  },
+  "2129845|t66": {
+   "safest": {
+    "lead": [
+     "Charizard",
+     "Garchomp"
+    ],
+    "back": [
+     "Farigiraf",
+     "Alcremie"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Charizard",
+     "Zoroark-Hisui"
+    ],
+    "back": [
+     "Farigiraf",
+     "Alcremie"
+    ]
+   },
+   "win_safest": 0.582,
+   "win_best": 0.738
+  },
+  "2129845|t219": {
+   "safest": {
+    "lead": [
+     "Zoroark-Hisui",
+     "Farigiraf"
+    ],
+    "back": [
+     "Kingambit",
+     "Garchomp"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Zoroark-Hisui",
+     "Kingambit"
+    ],
+    "back": [
+     "Farigiraf",
+     "Garchomp"
+    ]
+   },
+   "win_safest": 0.161,
+   "win_best": 0.302
+  },
+  "2129845|t42": {
+   "safest": {
+    "lead": [
+     "Zoroark-Hisui",
+     "Charizard"
+    ],
+    "back": [
+     "Kingambit",
+     "Garchomp"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Charizard",
+     "Garchomp"
+    ],
+    "back": [
+     "Kingambit",
+     "Alcremie"
+    ]
+   },
+   "win_safest": 0.391,
+   "win_best": 0.47
+  },
+  "2129845|t117": {
+   "safest": {
+    "lead": [
+     "Charizard",
+     "Alcremie"
+    ],
+    "back": [
+     "Farigiraf",
+     "Zoroark-Hisui"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Charizard",
+     "Alcremie"
+    ],
+    "back": [
+     "Farigiraf",
+     "Zoroark-Hisui"
+    ]
+   },
+   "win_safest": 0.595,
+   "win_best": 0.595
+  },
+  "2129845|t331": {
+   "safest": {
+    "lead": [
+     "Kingambit",
+     "Charizard"
+    ],
+    "back": [
+     "Farigiraf",
+     "Garchomp"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Kingambit",
+     "Charizard"
+    ],
+    "back": [
+     "Farigiraf",
+     "Garchomp"
+    ]
+   },
+   "win_safest": 0.368,
+   "win_best": 0.368
+  },
+  "2129845|t118": {
+   "safest": {
+    "lead": [
+     "Charizard",
+     "Zoroark-Hisui"
+    ],
+    "back": [
+     "Kingambit",
+     "Farigiraf"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Charizard",
+     "Zoroark-Hisui"
+    ],
+    "back": [
+     "Garchomp",
+     "Kingambit"
+    ]
+   },
+   "win_safest": 0.508,
+   "win_best": 0.656
+  },
+  "2129845|t319": {
+   "safest": {
+    "lead": [
+     "Zoroark-Hisui",
+     "Kingambit"
+    ],
+    "back": [
+     "Charizard",
+     "Farigiraf"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Garchomp",
+     "Alcremie"
+    ],
+    "back": [
+     "Kingambit",
+     "Charizard"
+    ]
+   },
+   "win_safest": 0.545,
+   "win_best": 0.687
+  },
+  "2129845|t262": {
+   "safest": {
+    "lead": [
+     "Zoroark-Hisui",
+     "Kingambit"
+    ],
+    "back": [
+     "Charizard",
+     "Garchomp"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Zoroark-Hisui",
+     "Garchomp"
+    ],
+    "back": [
+     "Charizard",
+     "Kingambit"
+    ]
+   },
+   "win_safest": 0.249,
+   "win_best": 0.254
+  },
+  "2129845|t301": {
+   "safest": {
+    "lead": [
+     "Zoroark-Hisui",
+     "Charizard"
+    ],
+    "back": [
+     "Garchomp",
+     "Kingambit"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Charizard",
+     "Garchomp"
+    ],
+    "back": [
+     "Farigiraf",
+     "Kingambit"
+    ]
+   },
+   "win_safest": 0.26,
+   "win_best": 0.494
+  },
+  "2129845|t82": {
+   "safest": {
+    "lead": [
+     "Kingambit",
+     "Zoroark-Hisui"
+    ],
+    "back": [
+     "Charizard",
+     "Garchomp"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Kingambit",
+     "Zoroark-Hisui"
+    ],
+    "back": [
+     "Charizard",
+     "Garchomp"
+    ]
+   },
+   "win_safest": 0.8,
+   "win_best": 0.8
+  },
+  "2129845|t138": {
+   "safest": {
+    "lead": [
+     "Kingambit",
+     "Garchomp"
+    ],
+    "back": [
+     "Charizard",
+     "Zoroark-Hisui"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Zoroark-Hisui",
+     "Kingambit"
+    ],
+    "back": [
+     "Charizard",
+     "Garchomp"
+    ]
+   },
+   "win_safest": 0.728,
+   "win_best": 0.772
+  },
+  "2129845|t187": {
+   "safest": {
+    "lead": [
+     "Kingambit",
+     "Alcremie"
+    ],
+    "back": [
+     "Garchomp",
+     "Farigiraf"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Kingambit",
+     "Alcremie"
+    ],
+    "back": [
+     "Garchomp",
+     "Farigiraf"
+    ]
+   },
+   "win_safest": 0.649,
+   "win_best": 0.649
+  },
+  "2129845|t59": {
+   "safest": {
+    "lead": [
+     "Charizard",
+     "Alcremie"
+    ],
+    "back": [
+     "Kingambit",
+     "Zoroark-Hisui"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Kingambit",
+     "Farigiraf"
+    ],
+    "back": [
+     "Charizard",
+     "Zoroark-Hisui"
+    ]
+   },
+   "win_safest": 0.09,
+   "win_best": 0.555
+  },
+  "2129848|t58": {
+   "safest": {
+    "lead": [
+     "Pelipper",
+     "Grimmsnarl"
+    ],
+    "back": [
+     "Archaludon",
+     "Swampert"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Pelipper",
+     "Swampert"
+    ],
+    "back": [
+     "Sinistcha",
+     "Grimmsnarl"
+    ]
+   },
+   "win_safest": 0.498,
+   "win_best": 0.634
+  },
+  "2129848|t0": {
+   "safest": {
+    "lead": [
+     "Swampert",
+     "Pelipper"
+    ],
+    "back": [
+     "Archaludon",
+     "Bellibolt"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Archaludon",
+     "Pelipper"
+    ],
+    "back": [
+     "Sinistcha",
+     "Swampert"
+    ]
+   },
+   "win_safest": 0.251,
+   "win_best": 0.459
+  },
+  "2129848|t155": {
+   "safest": {
+    "lead": [
+     "Pelipper",
+     "Grimmsnarl"
+    ],
+    "back": [
+     "Archaludon",
+     "Sinistcha"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Pelipper",
+     "Grimmsnarl"
+    ],
+    "back": [
+     "Archaludon",
+     "Sinistcha"
+    ]
+   },
+   "win_safest": 0.365,
+   "win_best": 0.365
+  },
+  "2129848|t17": {
+   "safest": {
+    "lead": [
+     "Grimmsnarl",
+     "Archaludon"
+    ],
+    "back": [
+     "Swampert",
+     "Pelipper"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Grimmsnarl",
+     "Archaludon"
+    ],
+    "back": [
+     "Swampert",
+     "Pelipper"
+    ]
+   },
+   "win_safest": 0.309,
+   "win_best": 0.309
+  },
+  "2129848|t318": {
+   "safest": {
+    "lead": [
+     "Grimmsnarl",
+     "Archaludon"
+    ],
+    "back": [
+     "Pelipper",
+     "Sinistcha"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Grimmsnarl",
+     "Archaludon"
+    ],
+    "back": [
+     "Pelipper",
+     "Sinistcha"
+    ]
+   },
+   "win_safest": 0.352,
+   "win_best": 0.352
+  },
+  "2129848|t171": {
+   "safest": {
+    "lead": [
+     "Grimmsnarl",
+     "Archaludon"
+    ],
+    "back": [
+     "Pelipper",
+     "Sinistcha"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Grimmsnarl",
+     "Archaludon"
+    ],
+    "back": [
+     "Pelipper",
+     "Swampert"
+    ]
+   },
+   "win_safest": 0.442,
+   "win_best": 0.637
+  },
+  "2129848|t263": {
+   "safest": {
+    "lead": [
+     "Pelipper",
+     "Grimmsnarl"
+    ],
+    "back": [
+     "Archaludon",
+     "Swampert"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Pelipper",
+     "Grimmsnarl"
+    ],
+    "back": [
+     "Archaludon",
+     "Swampert"
+    ]
+   },
+   "win_safest": 0.601,
+   "win_best": 0.601
+  },
+  "2129848|t66": {
+   "safest": {
+    "lead": [
+     "Grimmsnarl",
+     "Archaludon"
+    ],
+    "back": [
+     "Pelipper",
+     "Sinistcha"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Grimmsnarl",
+     "Bellibolt"
+    ],
+    "back": [
+     "Swampert",
+     "Pelipper"
+    ]
+   },
+   "win_safest": 0.358,
+   "win_best": 0.592
+  },
+  "2129848|t219": {
+   "safest": {
+    "lead": [
+     "Pelipper",
+     "Swampert"
+    ],
+    "back": [
+     "Sinistcha",
+     "Archaludon"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Pelipper",
+     "Grimmsnarl"
+    ],
+    "back": [
+     "Sinistcha",
+     "Archaludon"
+    ]
+   },
+   "win_safest": 0.452,
+   "win_best": 0.605
+  },
+  "2129848|t42": {
+   "safest": {
+    "lead": [
+     "Pelipper",
+     "Swampert"
+    ],
+    "back": [
+     "Archaludon",
+     "Grimmsnarl"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Pelipper",
+     "Grimmsnarl"
+    ],
+    "back": [
+     "Archaludon",
+     "Swampert"
+    ]
+   },
+   "win_safest": 0.319,
+   "win_best": 0.538
+  },
+  "2129848|t117": {
+   "safest": {
+    "lead": [
+     "Grimmsnarl",
+     "Swampert"
+    ],
+    "back": [
+     "Pelipper",
+     "Archaludon"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Grimmsnarl",
+     "Swampert"
+    ],
+    "back": [
+     "Pelipper",
+     "Archaludon"
+    ]
+   },
+   "win_safest": 0.097,
+   "win_best": 0.097
+  },
+  "2129848|t331": {
+   "safest": {
+    "lead": [
+     "Pelipper",
+     "Archaludon"
+    ],
+    "back": [
+     "Sinistcha",
+     "Swampert"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Pelipper",
+     "Grimmsnarl"
+    ],
+    "back": [
+     "Archaludon",
+     "Swampert"
+    ]
+   },
+   "win_safest": 0.382,
+   "win_best": 0.466
+  },
+  "2129848|t118": {
+   "safest": {
+    "lead": [
+     "Grimmsnarl",
+     "Archaludon"
+    ],
+    "back": [
+     "Pelipper",
+     "Sinistcha"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Pelipper",
+     "Archaludon"
+    ],
+    "back": [
+     "Sinistcha",
+     "Grimmsnarl"
+    ]
+   },
+   "win_safest": 0.882,
+   "win_best": 0.933
+  },
+  "2129848|t319": {
+   "safest": {
+    "lead": [
+     "Grimmsnarl",
+     "Archaludon"
+    ],
+    "back": [
+     "Pelipper",
+     "Sinistcha"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Grimmsnarl",
+     "Sinistcha"
+    ],
+    "back": [
+     "Archaludon",
+     "Pelipper"
+    ]
+   },
+   "win_safest": 0.771,
+   "win_best": 0.803
+  },
+  "2129848|t262": {
+   "safest": {
+    "lead": [
+     "Pelipper",
+     "Archaludon"
+    ],
+    "back": [
+     "Sinistcha",
+     "Swampert"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Pelipper",
+     "Archaludon"
+    ],
+    "back": [
+     "Sinistcha",
+     "Swampert"
+    ]
+   },
+   "win_safest": 0.66,
+   "win_best": 0.66
+  },
+  "2129848|t301": {
+   "safest": {
+    "lead": [
+     "Grimmsnarl",
+     "Pelipper"
+    ],
+    "back": [
+     "Archaludon",
+     "Sinistcha"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Grimmsnarl",
+     "Pelipper"
+    ],
+    "back": [
+     "Archaludon",
+     "Sinistcha"
+    ]
+   },
+   "win_safest": 0.418,
+   "win_best": 0.418
+  },
+  "2129848|t82": {
+   "safest": {
+    "lead": [
+     "Pelipper",
+     "Archaludon"
+    ],
+    "back": [
+     "Swampert",
+     "Sinistcha"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Pelipper",
+     "Archaludon"
+    ],
+    "back": [
+     "Swampert",
+     "Grimmsnarl"
+    ]
+   },
+   "win_safest": 0.385,
+   "win_best": 0.527
+  },
+  "2129848|t138": {
+   "safest": {
+    "lead": [
+     "Swampert",
+     "Sinistcha"
+    ],
+    "back": [
+     "Archaludon",
+     "Pelipper"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Swampert",
+     "Sinistcha"
+    ],
+    "back": [
+     "Archaludon",
+     "Pelipper"
+    ]
+   },
+   "win_safest": 0.868,
+   "win_best": 0.868
+  },
+  "2129848|t187": {
+   "safest": {
+    "lead": [
+     "Pelipper",
+     "Grimmsnarl"
+    ],
+    "back": [
+     "Archaludon",
+     "Sinistcha"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Pelipper",
+     "Grimmsnarl"
+    ],
+    "back": [
+     "Archaludon",
+     "Swampert"
+    ]
+   },
+   "win_safest": 0.245,
+   "win_best": 0.749
+  },
+  "2129855|t58": {
+   "safest": {
+    "lead": [
+     "Excadrill",
+     "Tyranitar"
+    ],
+    "back": [
+     "Staraptor",
+     "Gholdengo"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Excadrill",
+     "Tyranitar"
+    ],
+    "back": [
+     "Staraptor",
+     "Gholdengo"
+    ]
+   },
+   "win_safest": 0.808,
+   "win_best": 0.808
+  },
+  "2129855|t0": {
+   "safest": {
+    "lead": [
+     "Staraptor",
+     "Gholdengo"
+    ],
+    "back": [
+     "Sinistcha",
+     "Tyranitar"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Staraptor",
+     "Gholdengo"
+    ],
+    "back": [
+     "Sinistcha",
+     "Tyranitar"
+    ]
+   },
+   "win_safest": 0.648,
+   "win_best": 0.648
+  },
+  "2129855|t155": {
+   "safest": {
+    "lead": [
+     "Gholdengo",
+     "Staraptor"
+    ],
+    "back": [
+     "Tyranitar",
+     "Sinistcha"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Staraptor",
+     "Tyranitar"
+    ],
+    "back": [
+     "Sinistcha",
+     "Excadrill"
+    ]
+   },
+   "win_safest": 0.736,
+   "win_best": 0.789
+  },
+  "2129855|t17": {
+   "safest": {
+    "lead": [
+     "Staraptor",
+     "Excadrill"
+    ],
+    "back": [
+     "Tyranitar",
+     "Sinistcha"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Staraptor",
+     "Excadrill"
+    ],
+    "back": [
+     "Tyranitar",
+     "Sinistcha"
+    ]
+   },
+   "win_safest": 0.789,
+   "win_best": 0.789
+  },
+  "2129855|t318": {
+   "safest": {
+    "lead": [
+     "Excadrill",
+     "Staraptor"
+    ],
+    "back": [
+     "Gholdengo",
+     "Tyranitar"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Excadrill",
+     "Staraptor"
+    ],
+    "back": [
+     "Gholdengo",
+     "Tyranitar"
+    ]
+   },
+   "win_safest": 0.536,
+   "win_best": 0.536
+  },
+  "2129855|t171": {
+   "safest": {
+    "lead": [
+     "Tyranitar",
+     "Staraptor"
+    ],
+    "back": [
+     "Sinistcha",
+     "Clefable"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Tyranitar",
+     "Staraptor"
+    ],
+    "back": [
+     "Sinistcha",
+     "Clefable"
+    ]
+   },
+   "win_safest": 0.445,
+   "win_best": 0.445
+  },
+  "2129855|t263": {
+   "safest": {
+    "lead": [
+     "Gholdengo",
+     "Staraptor"
+    ],
+    "back": [
+     "Excadrill",
+     "Tyranitar"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Gholdengo",
+     "Staraptor"
+    ],
+    "back": [
+     "Excadrill",
+     "Tyranitar"
+    ]
+   },
+   "win_safest": 0.77,
+   "win_best": 0.77
+  },
+  "2129855|t66": {
+   "safest": {
+    "lead": [
+     "Gholdengo",
+     "Tyranitar"
+    ],
+    "back": [
+     "Excadrill",
+     "Clefable"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Excadrill",
+     "Staraptor"
+    ],
+    "back": [
+     "Gholdengo",
+     "Tyranitar"
+    ]
+   },
+   "win_safest": 0.67,
+   "win_best": 0.772
+  },
+  "2129855|t219": {
+   "safest": {
+    "lead": [
+     "Gholdengo",
+     "Staraptor"
+    ],
+    "back": [
+     "Tyranitar",
+     "Excadrill"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Staraptor",
+     "Tyranitar"
+    ],
+    "back": [
+     "Gholdengo",
+     "Sinistcha"
+    ]
+   },
+   "win_safest": 0.402,
+   "win_best": 0.528
+  },
+  "2129855|t42": {
+   "safest": {
+    "lead": [
+     "Gholdengo",
+     "Staraptor"
+    ],
+    "back": [
+     "Tyranitar",
+     "Excadrill"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Gholdengo",
+     "Excadrill"
+    ],
+    "back": [
+     "Tyranitar",
+     "Staraptor"
+    ]
+   },
+   "win_safest": 0.228,
+   "win_best": 0.243
+  },
+  "2129855|t117": {
+   "safest": {
+    "lead": [
+     "Excadrill",
+     "Tyranitar"
+    ],
+    "back": [
+     "Gholdengo",
+     "Clefable"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Excadrill",
+     "Tyranitar"
+    ],
+    "back": [
+     "Staraptor",
+     "Gholdengo"
+    ]
+   },
+   "win_safest": 0.687,
+   "win_best": 0.736
+  },
+  "2129855|t331": {
+   "safest": {
+    "lead": [
+     "Gholdengo",
+     "Staraptor"
+    ],
+    "back": [
+     "Tyranitar",
+     "Sinistcha"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Excadrill",
+     "Staraptor"
+    ],
+    "back": [
+     "Gholdengo",
+     "Sinistcha"
+    ]
+   },
+   "win_safest": 0.378,
+   "win_best": 0.564
+  },
+  "2129855|t118": {
+   "safest": {
+    "lead": [
+     "Tyranitar",
+     "Excadrill"
+    ],
+    "back": [
+     "Sinistcha",
+     "Staraptor"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Staraptor",
+     "Gholdengo"
+    ],
+    "back": [
+     "Sinistcha",
+     "Tyranitar"
+    ]
+   },
+   "win_safest": 0.573,
+   "win_best": 0.647
+  },
+  "2129855|t319": {
+   "safest": {
+    "lead": [
+     "Staraptor",
+     "Tyranitar"
+    ],
+    "back": [
+     "Gholdengo",
+     "Excadrill"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Staraptor",
+     "Tyranitar"
+    ],
+    "back": [
+     "Gholdengo",
+     "Excadrill"
+    ]
+   },
+   "win_safest": 0.769,
+   "win_best": 0.769
+  },
+  "2129855|t262": {
+   "safest": {
+    "lead": [
+     "Gholdengo",
+     "Tyranitar"
+    ],
+    "back": [
+     "Excadrill",
+     "Sinistcha"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Gholdengo",
+     "Excadrill"
+    ],
+    "back": [
+     "Tyranitar",
+     "Sinistcha"
+    ]
+   },
+   "win_safest": 0.381,
+   "win_best": 0.537
+  },
+  "2129855|t301": {
+   "safest": {
+    "lead": [
+     "Excadrill",
+     "Staraptor"
+    ],
+    "back": [
+     "Tyranitar",
+     "Gholdengo"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Excadrill",
+     "Tyranitar"
+    ],
+    "back": [
+     "Staraptor",
+     "Gholdengo"
+    ]
+   },
+   "win_safest": 0.38,
+   "win_best": 0.457
+  },
+  "2129855|t82": {
+   "safest": {
+    "lead": [
+     "Excadrill",
+     "Staraptor"
+    ],
+    "back": [
+     "Gholdengo",
+     "Clefable"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Staraptor",
+     "Tyranitar"
+    ],
+    "back": [
+     "Gholdengo",
+     "Excadrill"
+    ]
+   },
+   "win_safest": 0.757,
+   "win_best": 0.777
+  },
+  "2129855|t138": {
+   "safest": {
+    "lead": [
+     "Staraptor",
+     "Gholdengo"
+    ],
+    "back": [
+     "Tyranitar",
+     "Sinistcha"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Staraptor",
+     "Excadrill"
+    ],
+    "back": [
+     "Tyranitar",
+     "Sinistcha"
+    ]
+   },
+   "win_safest": 0.521,
+   "win_best": 0.701
+  },
+  "2129855|t187": {
+   "safest": {
+    "lead": [
+     "Tyranitar",
+     "Excadrill"
+    ],
+    "back": [
+     "Staraptor",
+     "Clefable"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Tyranitar",
+     "Excadrill"
+    ],
+    "back": [
+     "Staraptor",
+     "Clefable"
+    ]
+   },
+   "win_safest": 0.727,
+   "win_best": 0.727
+  },
+  "2129958|t58": {
+   "safest": {
+    "lead": [
+     "Swampert",
+     "Politoed"
+    ],
+    "back": [
+     "Rillaboom",
+     "Incineroar"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Gengar",
+     "Incineroar"
+    ],
+    "back": [
+     "Politoed",
+     "Archaludon"
+    ]
+   },
+   "win_safest": 0.302,
+   "win_best": 0.338
+  },
+  "2129958|t0": {
+   "safest": {
+    "lead": [
+     "Gengar",
+     "Rillaboom"
+    ],
+    "back": [
+     "Archaludon",
+     "Politoed"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Archaludon",
+     "Incineroar"
+    ],
+    "back": [
+     "Swampert",
+     "Politoed"
+    ]
+   },
+   "win_safest": 0.593,
+   "win_best": 0.636
+  },
+  "2129958|t155": {
+   "safest": {
+    "lead": [
+     "Gengar",
+     "Politoed"
+    ],
+    "back": [
+     "Archaludon",
+     "Incineroar"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Gengar",
+     "Politoed"
+    ],
+    "back": [
+     "Archaludon",
+     "Incineroar"
+    ]
+   },
+   "win_safest": 0.706,
+   "win_best": 0.706
+  },
+  "2129958|t17": {
+   "safest": {
+    "lead": [
+     "Gengar",
+     "Incineroar"
+    ],
+    "back": [
+     "Rillaboom",
+     "Archaludon"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Gengar",
+     "Incineroar"
+    ],
+    "back": [
+     "Rillaboom",
+     "Archaludon"
+    ]
+   },
+   "win_safest": 0.727,
+   "win_best": 0.727
+  },
+  "2129958|t318": {
+   "safest": {
+    "lead": [
+     "Gengar",
+     "Incineroar"
+    ],
+    "back": [
+     "Politoed",
+     "Swampert"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Swampert",
+     "Incineroar"
+    ],
+    "back": [
+     "Politoed",
+     "Archaludon"
+    ]
+   },
+   "win_safest": 0.574,
+   "win_best": 0.704
+  },
+  "2129958|t171": {
+   "safest": {
+    "lead": [
+     "Swampert",
+     "Incineroar"
+    ],
+    "back": [
+     "Archaludon",
+     "Politoed"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Gengar",
+     "Incineroar"
+    ],
+    "back": [
+     "Politoed",
+     "Rillaboom"
+    ]
+   },
+   "win_safest": 0.362,
+   "win_best": 0.844
+  },
+  "2129958|t263": {
+   "safest": {
+    "lead": [
+     "Rillaboom",
+     "Politoed"
+    ],
+    "back": [
+     "Incineroar",
+     "Swampert"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Rillaboom",
+     "Politoed"
+    ],
+    "back": [
+     "Incineroar",
+     "Swampert"
+    ]
+   },
+   "win_safest": 0.568,
+   "win_best": 0.568
+  },
+  "2129958|t66": {
+   "safest": {
+    "lead": [
+     "Gengar",
+     "Rillaboom"
+    ],
+    "back": [
+     "Incineroar",
+     "Politoed"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Gengar",
+     "Rillaboom"
+    ],
+    "back": [
+     "Incineroar",
+     "Politoed"
+    ]
+   },
+   "win_safest": 0.416,
+   "win_best": 0.416
+  },
+  "2129958|t219": {
+   "safest": {
+    "lead": [
+     "Incineroar",
+     "Politoed"
+    ],
+    "back": [
+     "Rillaboom",
+     "Swampert"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Incineroar",
+     "Politoed"
+    ],
+    "back": [
+     "Rillaboom",
+     "Swampert"
+    ]
+   },
+   "win_safest": 0.778,
+   "win_best": 0.778
+  },
+  "2129958|t42": {
+   "safest": {
+    "lead": [
+     "Swampert",
+     "Politoed"
+    ],
+    "back": [
+     "Rillaboom",
+     "Incineroar"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Gengar",
+     "Rillaboom"
+    ],
+    "back": [
+     "Politoed",
+     "Incineroar"
+    ]
+   },
+   "win_safest": 0.134,
+   "win_best": 0.679
+  },
+  "2129958|t117": {
+   "safest": {
+    "lead": [
+     "Gengar",
+     "Incineroar"
+    ],
+    "back": [
+     "Politoed",
+     "Swampert"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Gengar",
+     "Incineroar"
+    ],
+    "back": [
+     "Politoed",
+     "Archaludon"
+    ]
+   },
+   "win_safest": 0.502,
+   "win_best": 0.662
+  },
+  "2129958|t331": {
+   "safest": {
+    "lead": [
+     "Gengar",
+     "Incineroar"
+    ],
+    "back": [
+     "Politoed",
+     "Archaludon"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Gengar",
+     "Archaludon"
+    ],
+    "back": [
+     "Incineroar",
+     "Politoed"
+    ]
+   },
+   "win_safest": 0.596,
+   "win_best": 0.727
+  },
+  "2129958|t118": {
+   "safest": {
+    "lead": [
+     "Politoed",
+     "Archaludon"
+    ],
+    "back": [
+     "Rillaboom",
+     "Swampert"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Politoed",
+     "Archaludon"
+    ],
+    "back": [
+     "Rillaboom",
+     "Incineroar"
+    ]
+   },
+   "win_safest": 0.794,
+   "win_best": 0.813
+  },
+  "2129958|t262": {
+   "safest": {
+    "lead": [
+     "Gengar",
+     "Rillaboom"
+    ],
+    "back": [
+     "Incineroar",
+     "Politoed"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Gengar",
+     "Incineroar"
+    ],
+    "back": [
+     "Rillaboom",
+     "Swampert"
+    ]
+   },
+   "win_safest": 0.506,
+   "win_best": 0.65
+  },
+  "2129958|t301": {
+   "safest": {
+    "lead": [
+     "Swampert",
+     "Incineroar"
+    ],
+    "back": [
+     "Archaludon",
+     "Politoed"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Gengar",
+     "Incineroar"
+    ],
+    "back": [
+     "Archaludon",
+     "Politoed"
+    ]
+   },
+   "win_safest": 0.666,
+   "win_best": 0.899
+  },
+  "2129958|t82": {
+   "safest": {
+    "lead": [
+     "Swampert",
+     "Politoed"
+    ],
+    "back": [
+     "Archaludon",
+     "Gengar"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Archaludon",
+     "Politoed"
+    ],
+    "back": [
+     "Incineroar",
+     "Swampert"
+    ]
+   },
+   "win_safest": 0.509,
+   "win_best": 0.59
+  },
+  "2129958|t138": {
+   "safest": {
+    "lead": [
+     "Incineroar",
+     "Archaludon"
+    ],
+    "back": [
+     "Swampert",
+     "Rillaboom"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Incineroar",
+     "Swampert"
+    ],
+    "back": [
+     "Archaludon",
+     "Rillaboom"
+    ]
+   },
+   "win_safest": 0.925,
+   "win_best": 0.927
+  },
+  "2129958|t187": {
+   "safest": {
+    "lead": [
+     "Gengar",
+     "Incineroar"
+    ],
+    "back": [
+     "Politoed",
+     "Archaludon"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Gengar",
+     "Incineroar"
+    ],
+    "back": [
+     "Politoed",
+     "Archaludon"
+    ]
+   },
+   "win_safest": 0.779,
+   "win_best": 0.779
+  },
+  "2129958|t59": {
+   "safest": {
+    "lead": [
+     "Gengar",
+     "Politoed"
+    ],
+    "back": [
+     "Rillaboom",
+     "Archaludon"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Gengar",
+     "Archaludon"
+    ],
+    "back": [
+     "Politoed",
+     "Incineroar"
+    ]
+   },
+   "win_safest": 0.688,
+   "win_best": 0.759
+  },
+  "2129960|t58": {
+   "safest": {
+    "lead": [
+     "Heatran",
+     "Oranguru"
+    ],
+    "back": [
+     "Hatterene",
+     "Tyranitar"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Heatran",
+     "Oranguru"
+    ],
+    "back": [
+     "Hatterene",
+     "Tyranitar"
+    ]
+   },
+   "win_safest": 0.719,
+   "win_best": 0.719
+  },
+  "2129960|t0": {
+   "safest": {
+    "lead": [
+     "Regidrago",
+     "Oranguru"
+    ],
+    "back": [
+     "Hatterene",
+     "Heatran"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Regidrago",
+     "Oranguru"
+    ],
+    "back": [
+     "Hatterene",
+     "Tyranitar"
+    ]
+   },
+   "win_safest": 0.387,
+   "win_best": 0.388
+  },
+  "2129960|t155": {
+   "safest": {
+    "lead": [
+     "Regidrago",
+     "Hatterene"
+    ],
+    "back": [
+     "Tyranitar",
+     "Oranguru"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Tyranitar",
+     "Oranguru"
+    ],
+    "back": [
+     "Regidrago",
+     "Hatterene"
+    ]
+   },
+   "win_safest": 0.311,
+   "win_best": 0.392
+  },
+  "2129960|t17": {
+   "safest": {
+    "lead": [
+     "Hatterene",
+     "Tyranitar"
+    ],
+    "back": [
+     "Regidrago",
+     "Tsareena"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Hatterene",
+     "Tsareena"
+    ],
+    "back": [
+     "Regidrago",
+     "Tyranitar"
+    ]
+   },
+   "win_safest": 0.455,
+   "win_best": 0.839
+  },
+  "2129960|t318": {
+   "safest": {
+    "lead": [
+     "Hatterene",
+     "Oranguru"
+    ],
+    "back": [
+     "Heatran",
+     "Regidrago"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Regidrago",
+     "Hatterene"
+    ],
+    "back": [
+     "Heatran",
+     "Oranguru"
+    ]
+   },
+   "win_safest": 0.736,
+   "win_best": 0.779
+  },
+  "2129960|t171": {
+   "safest": {
+    "lead": [
+     "Regidrago",
+     "Oranguru"
+    ],
+    "back": [
+     "Tsareena",
+     "Tyranitar"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Regidrago",
+     "Tsareena"
+    ],
+    "back": [
+     "Heatran",
+     "Tyranitar"
+    ]
+   },
+   "win_safest": 0.089,
+   "win_best": 0.314
+  },
+  "2129960|t263": {
+   "safest": {
+    "lead": [
+     "Regidrago",
+     "Oranguru"
+    ],
+    "back": [
+     "Heatran",
+     "Tsareena"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Hatterene",
+     "Oranguru"
+    ],
+    "back": [
+     "Heatran",
+     "Tyranitar"
+    ]
+   },
+   "win_safest": 0.246,
+   "win_best": 0.306
+  },
+  "2129960|t66": {
+   "safest": {
+    "lead": [
+     "Hatterene",
+     "Oranguru"
+    ],
+    "back": [
+     "Regidrago",
+     "Heatran"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Hatterene",
+     "Oranguru"
+    ],
+    "back": [
+     "Regidrago",
+     "Heatran"
+    ]
+   },
+   "win_safest": 0.715,
+   "win_best": 0.715
+  },
+  "2129960|t219": {
+   "safest": {
+    "lead": [
+     "Regidrago",
+     "Hatterene"
+    ],
+    "back": [
+     "Tsareena",
+     "Oranguru"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Regidrago",
+     "Hatterene"
+    ],
+    "back": [
+     "Tsareena",
+     "Oranguru"
+    ]
+   },
+   "win_safest": 0.906,
+   "win_best": 0.906
+  },
+  "2129960|t42": {
+   "safest": {
+    "lead": [
+     "Hatterene",
+     "Heatran"
+    ],
+    "back": [
+     "Tyranitar",
+     "Oranguru"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Hatterene",
+     "Heatran"
+    ],
+    "back": [
+     "Tyranitar",
+     "Oranguru"
+    ]
+   },
+   "win_safest": 0.446,
+   "win_best": 0.446
+  },
+  "2129960|t117": {
+   "safest": {
+    "lead": [
+     "Regidrago",
+     "Oranguru"
+    ],
+    "back": [
+     "Tyranitar",
+     "Hatterene"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Regidrago",
+     "Hatterene"
+    ],
+    "back": [
+     "Heatran",
+     "Oranguru"
+    ]
+   },
+   "win_safest": 0.524,
+   "win_best": 0.72
+  },
+  "2129960|t331": {
+   "safest": {
+    "lead": [
+     "Heatran",
+     "Tsareena"
+    ],
+    "back": [
+     "Regidrago",
+     "Hatterene"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Hatterene",
+     "Tsareena"
+    ],
+    "back": [
+     "Heatran",
+     "Regidrago"
+    ]
+   },
+   "win_safest": 0.177,
+   "win_best": 0.316
+  },
+  "2129960|t118": {
+   "safest": {
+    "lead": [
+     "Tsareena",
+     "Tyranitar"
+    ],
+    "back": [
+     "Hatterene",
+     "Regidrago"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Tsareena",
+     "Tyranitar"
+    ],
+    "back": [
+     "Hatterene",
+     "Regidrago"
+    ]
+   },
+   "win_safest": 0.629,
+   "win_best": 0.629
+  },
+  "2129960|t319": {
+   "safest": {
+    "lead": [
+     "Hatterene",
+     "Tyranitar"
+    ],
+    "back": [
+     "Heatran",
+     "Oranguru"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Hatterene",
+     "Oranguru"
+    ],
+    "back": [
+     "Tyranitar",
+     "Tsareena"
+    ]
+   },
+   "win_safest": 0.513,
+   "win_best": 0.639
+  },
+  "2129960|t262": {
+   "safest": {
+    "lead": [
+     "Tsareena",
+     "Oranguru"
+    ],
+    "back": [
+     "Regidrago",
+     "Tyranitar"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Regidrago",
+     "Oranguru"
+    ],
+    "back": [
+     "Tyranitar",
+     "Tsareena"
+    ]
+   },
+   "win_safest": 0.37,
+   "win_best": 0.735
+  },
+  "2129960|t301": {
+   "safest": {
+    "lead": [
+     "Tyranitar",
+     "Oranguru"
+    ],
+    "back": [
+     "Regidrago",
+     "Hatterene"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Tyranitar",
+     "Oranguru"
+    ],
+    "back": [
+     "Regidrago",
+     "Hatterene"
+    ]
+   },
+   "win_safest": 0.828,
+   "win_best": 0.828
+  },
+  "2129960|t82": {
+   "safest": {
+    "lead": [
+     "Regidrago",
+     "Heatran"
+    ],
+    "back": [
+     "Tyranitar",
+     "Hatterene"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Regidrago",
+     "Heatran"
+    ],
+    "back": [
+     "Tyranitar",
+     "Hatterene"
+    ]
+   },
+   "win_safest": 0.483,
+   "win_best": 0.483
+  },
+  "2129960|t138": {
+   "safest": {
+    "lead": [
+     "Regidrago",
+     "Heatran"
+    ],
+    "back": [
+     "Tyranitar",
+     "Oranguru"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Regidrago",
+     "Heatran"
+    ],
+    "back": [
+     "Tyranitar",
+     "Oranguru"
+    ]
+   },
+   "win_safest": 0.911,
+   "win_best": 0.911
+  },
+  "2129960|t187": {
+   "safest": {
+    "lead": [
+     "Tyranitar",
+     "Oranguru"
+    ],
+    "back": [
+     "Heatran",
+     "Tsareena"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Tyranitar",
+     "Oranguru"
+    ],
+    "back": [
+     "Heatran",
+     "Tsareena"
+    ]
+   },
+   "win_safest": 0.548,
+   "win_best": 0.548
+  },
+  "2130078|t58": {
+   "safest": {
+    "lead": [
+     "Heatran",
+     "Empoleon"
+    ],
+    "back": [
+     "Rillaboom",
+     "Zoroark-Hisui"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Heatran",
+     "Empoleon"
+    ],
+    "back": [
+     "Rillaboom",
+     "Zoroark-Hisui"
+    ]
+   },
+   "win_safest": 0.598,
+   "win_best": 0.598
+  },
+  "2130078|t0": {
+   "safest": {
+    "lead": [
+     "Annihilape",
+     "Zoroark-Hisui"
+    ],
+    "back": [
+     "Rillaboom",
+     "Empoleon"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Annihilape",
+     "Rillaboom"
+    ],
+    "back": [
+     "Zoroark-Hisui",
+     "Empoleon"
+    ]
+   },
+   "win_safest": 0.01,
+   "win_best": 0.089
+  },
+  "2130078|t155": {
+   "safest": {
+    "lead": [
+     "Wyrdeer",
+     "Rillaboom"
+    ],
+    "back": [
+     "Annihilape",
+     "Heatran"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Heatran",
+     "Rillaboom"
+    ],
+    "back": [
+     "Annihilape",
+     "Wyrdeer"
+    ]
+   },
+   "win_safest": 0.167,
+   "win_best": 0.6
+  },
+  "2130078|t17": {
+   "safest": {
+    "lead": [
+     "Zoroark-Hisui",
+     "Annihilape"
+    ],
+    "back": [
+     "Heatran",
+     "Rillaboom"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Zoroark-Hisui",
+     "Rillaboom"
+    ],
+    "back": [
+     "Heatran",
+     "Empoleon"
+    ]
+   },
+   "win_safest": 0.068,
+   "win_best": 0.12
+  },
+  "2130078|t318": {
+   "safest": {
+    "lead": [
+     "Wyrdeer",
+     "Rillaboom"
+    ],
+    "back": [
+     "Annihilape",
+     "Heatran"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Wyrdeer",
+     "Heatran"
+    ],
+    "back": [
+     "Annihilape",
+     "Rillaboom"
+    ]
+   },
+   "win_safest": 0.55,
+   "win_best": 0.766
+  },
+  "2130078|t171": {
+   "safest": {
+    "lead": [
+     "Annihilape",
+     "Wyrdeer"
+    ],
+    "back": [
+     "Heatran",
+     "Rillaboom"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Annihilape",
+     "Empoleon"
+    ],
+    "back": [
+     "Heatran",
+     "Zoroark-Hisui"
+    ]
+   },
+   "win_safest": 0.194,
+   "win_best": 0.841
+  },
+  "2130078|t263": {
+   "safest": {
+    "lead": [
+     "Heatran",
+     "Rillaboom"
+    ],
+    "back": [
+     "Annihilape",
+     "Wyrdeer"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Wyrdeer",
+     "Heatran"
+    ],
+    "back": [
+     "Rillaboom",
+     "Annihilape"
+    ]
+   },
+   "win_safest": 0.327,
+   "win_best": 0.537
+  },
+  "2130078|t66": {
+   "safest": {
+    "lead": [
+     "Heatran",
+     "Zoroark-Hisui"
+    ],
+    "back": [
+     "Empoleon",
+     "Wyrdeer"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Heatran",
+     "Zoroark-Hisui"
+    ],
+    "back": [
+     "Empoleon",
+     "Wyrdeer"
+    ]
+   },
+   "win_safest": 0.566,
+   "win_best": 0.566
+  },
+  "2130078|t219": {
+   "safest": {
+    "lead": [
+     "Wyrdeer",
+     "Heatran"
+    ],
+    "back": [
+     "Annihilape",
+     "Rillaboom"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Wyrdeer",
+     "Heatran"
+    ],
+    "back": [
+     "Annihilape",
+     "Rillaboom"
+    ]
+   },
+   "win_safest": 0.753,
+   "win_best": 0.753
+  },
+  "2130078|t42": {
+   "safest": {
+    "lead": [
+     "Zoroark-Hisui",
+     "Empoleon"
+    ],
+    "back": [
+     "Wyrdeer",
+     "Rillaboom"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Wyrdeer",
+     "Annihilape"
+    ],
+    "back": [
+     "Zoroark-Hisui",
+     "Heatran"
+    ]
+   },
+   "win_safest": 0.152,
+   "win_best": 0.32
+  },
+  "2130078|t117": {
+   "safest": {
+    "lead": [
+     "Zoroark-Hisui",
+     "Wyrdeer"
+    ],
+    "back": [
+     "Heatran",
+     "Empoleon"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Zoroark-Hisui",
+     "Empoleon"
+    ],
+    "back": [
+     "Heatran",
+     "Wyrdeer"
+    ]
+   },
+   "win_safest": 0.354,
+   "win_best": 0.437
+  },
+  "2130078|t331": {
+   "safest": {
+    "lead": [
+     "Rillaboom",
+     "Empoleon"
+    ],
+    "back": [
+     "Heatran",
+     "Zoroark-Hisui"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Heatran",
+     "Annihilape"
+    ],
+    "back": [
+     "Rillaboom",
+     "Zoroark-Hisui"
+    ]
+   },
+   "win_safest": 0.131,
+   "win_best": 0.373
+  },
+  "2130078|t118": {
+   "safest": {
+    "lead": [
+     "Empoleon",
+     "Zoroark-Hisui"
+    ],
+    "back": [
+     "Rillaboom",
+     "Wyrdeer"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Empoleon",
+     "Zoroark-Hisui"
+    ],
+    "back": [
+     "Rillaboom",
+     "Wyrdeer"
+    ]
+   },
+   "win_safest": 0.516,
+   "win_best": 0.516
+  },
+  "2130078|t319": {
+   "safest": {
+    "lead": [
+     "Zoroark-Hisui",
+     "Empoleon"
+    ],
+    "back": [
+     "Wyrdeer",
+     "Heatran"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Zoroark-Hisui",
+     "Empoleon"
+    ],
+    "back": [
+     "Wyrdeer",
+     "Heatran"
+    ]
+   },
+   "win_safest": 0.746,
+   "win_best": 0.746
+  },
+  "2130078|t262": {
+   "safest": {
+    "lead": [
+     "Wyrdeer",
+     "Annihilape"
+    ],
+    "back": [
+     "Rillaboom",
+     "Empoleon"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Wyrdeer",
+     "Rillaboom"
+    ],
+    "back": [
+     "Annihilape",
+     "Heatran"
+    ]
+   },
+   "win_safest": 0.317,
+   "win_best": 0.374
+  },
+  "2130078|t301": {
+   "safest": {
+    "lead": [
+     "Wyrdeer",
+     "Empoleon"
+    ],
+    "back": [
+     "Annihilape",
+     "Heatran"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Annihilape",
+     "Wyrdeer"
+    ],
+    "back": [
+     "Heatran",
+     "Rillaboom"
+    ]
+   },
+   "win_safest": 0.684,
+   "win_best": 0.725
+  },
+  "2130078|t82": {
+   "safest": {
+    "lead": [
+     "Zoroark-Hisui",
+     "Heatran"
+    ],
+    "back": [
+     "Annihilape",
+     "Empoleon"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Empoleon",
+     "Heatran"
+    ],
+    "back": [
+     "Annihilape",
+     "Zoroark-Hisui"
+    ]
+   },
+   "win_safest": 0.593,
+   "win_best": 0.756
+  },
+  "2130078|t138": {
+   "safest": {
+    "lead": [
+     "Zoroark-Hisui",
+     "Rillaboom"
+    ],
+    "back": [
+     "Heatran",
+     "Annihilape"
+    ]
+   },
+   "best": {
+    "lead": [
+     "Zoroark-Hisui",
+     "Rillaboom"
+    ],
+    "back": [
+     "Heatran",
+     "Annihilape"
+    ]
+   },
+   "win_safest": 0.247,
+   "win_best": 0.247
+  }
+ }
 }
