@@ -1,0 +1,406 @@
+{
+ "week": "2026-12-20",
+ "hash": "a9e371cbe2a9",
+ "mine": [
+  {
+   "id": "2129960",
+   "title": "RegigigeM-D",
+   "members": [
+    "Hatterene",
+    "Tsareena",
+    "Regidrago",
+    "Heatran",
+    "Oranguru",
+    "Tyranitar"
+   ],
+   "paste": "Hatterene @ Focus Sash\nAbility: Magic Bounce\nLevel: 50\nEVs: 32 HP / 2 Def / 32 SpA\nQuiet Nature\n- Dazzling Gleam\n- Trick Room\n- Protect\n- Psychic\n\nTsareena @ Wide Lens\nAbility: Queenly Majesty\nLevel: 50\nEVs: 32 HP / 32 Atk / 1 Def / 1 SpD\nBrave Nature\n- Trop Kick\n- Triple Axel\n- Protect\n- High Jump Kick\n\nRegidrago @ Dragon Fang\nAbility: Dragon's Maw\nLevel: 50\nEVs: 20 Def / 32 SpA / 14 SpD\nQuiet Nature\n- Dragon Energy\n- Draco Meteor\n- Earth Power\n- Protect\n\nHeatran @ Heatranite\nAbility: Flash Fire\nLevel: 50\nEVs: 32 HP / 2 Def / 32 SpA\nQuiet Nature\n- Heat Wave\n- Protect\n- Earth Power\n- Flash Cannon\n\nOranguru @ Mental Herb\nAbility: Inner Focus\nLevel: 50\nEVs: 32 HP / 20 Def / 11 SpD / 3 Spe\nTimid Nature\n- Trick Room\n- Foul Play\n- Instruct\n- Encore\n\nTyranitar @ Tyranitarite\nAbility: Sand Stream\nLevel: 50\nEVs: 32 HP / 32 Atk / 2 SpD\nBrave Nature\n- Rock Slide\n- Assurance\n- Low Kick\n- Protect\n"
+  },
+  {
+   "id": "2129958",
+   "title": "Perisher Blu",
+   "members": [
+    "Archaludon",
+    "Gengar",
+    "Swampert",
+    "Incineroar",
+    "Rillaboom",
+    "Politoed"
+   ],
+   "paste": "Archaludon @ Leftovers\nAbility: Stamina\nLevel: 50\nEVs: 32 HP / 1 Def / 1 SpA / 19 SpD / 13 Spe\nCalm Nature\n- Electro Shot\n- Snarl\n- Draco Meteor\n- Protect\n\nGengar @ Gengarite\nAbility: Cursed Body\nLevel: 50\nEVs: 32 HP / 2 SpA / 21 SpD / 11 Spe\nModest Nature\n- Perish Song\n- Protect\n- Shadow Ball\n- Sludge Bomb\n\nSwampert @ Swampertite\nAbility: Torrent\nLevel: 50\nEVs: 21 HP / 32 Atk / 13 Spe\nAdamant Nature\n- High Horsepower\n- Ice Punch\n- Wave Crash\n- Protect\n\nIncineroar @ Chople Berry\nAbility: Intimidate\nLevel: 50\nEVs: 32 HP / 14 Def / 20 SpD\nRelaxed Nature\n- Flare Blitz\n- Parting Shot\n- Fake Out\n- Protect\n\nRillaboom @ Assault Vest\nAbility: Grassy Surge\nLevel: 50\nEVs: 32 HP / 20 Atk / 14 SpD\nBrave Nature\n- Fake Out\n- Grassy Glide\n- U-turn\n- Wood Hammer\n\nPolitoed @ Sitrus Berry\nAbility: Drizzle\nLevel: 50\nEVs: 32 HP / 22 Def / 11 SpA / 1 SpD\nBold Nature\n- Perish Song\n- Protect\n- Weather Ball\n- Hypnosis\n"
+  },
+  {
+   "id": "2129855",
+   "title": "Angel Dust",
+   "members": [
+    "Sinistcha",
+    "Excadrill",
+    "Staraptor",
+    "Gholdengo",
+    "Clefable",
+    "Tyranitar"
+   ],
+   "paste": "Sinistcha @ Rocky Helmet\nAbility: Hospitality\nLevel: 50\nEVs: 29 HP / 14 Def / 23 SpD\nBold Nature\n- Matcha Gotcha\n- Strength Sap\n- Calm Mind\n- Rage Powder\n\nExcadrill @ Focus Sash\nAbility: Sand Rush\nLevel: 50\nEVs: 32 Atk / 1 Def / 1 SpD / 32 Spe\nAdamant Nature\n- Protect\n- High Horsepower\n- Iron Head\n- Rock Slide\n\nStaraptor @ Staraptite\nAbility: Intimidate\nLevel: 50\nEVs: 29 HP / 1 Atk / 4 SpD / 32 Spe\nJolly Nature\n- Brave Bird\n- Close Combat\n- Protect\n- Roost\n\nGholdengo @ Life Orb\nAbility: Good as Gold\nLevel: 50\nEVs: 27 HP / 24 Def / 15 SpD\nModest Nature\n- Protect\n- Shadow Ball\n- Nasty Plot\n- Make It Rain\n\nClefable @ Sitrus Berry\nAbility: Unaware\nLevel: 50\nEVs: 32 HP / 20 Def / 14 SpD\nBold Nature\n- Follow Me\n- Cosmic Power\n- Stored Power\n- Charm\n\nTyranitar @ Tyranitarite\nAbility: Sand Stream\nLevel: 50\nEVs: 18 HP / 16 Atk / 32 Spe\nJolly Nature\n- Dragon Dance\n- Rock Slide\n- Knock Off\n- Protect\n"
+  },
+  {
+   "id": "2129848",
+   "title": "Bath Time 4U",
+   "members": [
+    "Grimmsnarl",
+    "Swampert",
+    "Pelipper",
+    "Archaludon",
+    "Sinistcha",
+    "Bellibolt"
+   ],
+   "paste": "Grimmsnarl @ Light Clay\nAbility: Prankster\nLevel: 50\nEVs: 32 HP / 19 Def / 15 SpD\nCareful Nature\n- Reflect\n- Light Screen\n- Parting Shot\n- Spirit Break\n\nSwampert @ Swampertite\nAbility: Torrent\nLevel: 50\nEVs: 32 HP / 32 Atk / 1 Def / 1 SpD\nAdamant Nature\n- Wave Crash\n- High Horsepower\n- Ice Punch\n- Protect\n\nPelipper @ Damp Rock\nAbility: Drizzle\nLevel: 50\nEVs: 2 HP / 32 SpA / 32 Spe\nModest Nature\n- Protect\n- Weather Ball\n- Hurricane\n- Tailwind\n\nArchaludon @ Leftovers\nAbility: Stamina\nLevel: 50\nEVs: 32 HP / 2 SpA / 29 SpD / 3 Spe\nCalm Nature\n- Dragon Pulse\n- Flash Cannon\n- Electro Shot\n- Protect\n\nSinistcha @ Sitrus Berry\nAbility: Hospitality\nLevel: 50\nEVs: 32 HP / 14 Def / 20 SpD\nBold Nature\n- Matcha Gotcha\n- Rage Powder\n- Protect\n- Trick Room\n\nBellibolt @ Big Root\nAbility: Electromorphosis\nLevel: 50\nEVs: 30 HP / 9 Def / 27 SpD\nModest Nature\n- Soak\n- Parabolic Charge\n- Toxic\n- Electroweb\n"
+  },
+  {
+   "id": "2129845",
+   "title": "Foul Play",
+   "members": [
+    "Farigiraf",
+    "Kingambit",
+    "Charizard",
+    "Zoroark-Hisui",
+    "Garchomp",
+    "Alcremie"
+   ],
+   "paste": "Farigiraf @ Leftovers\nAbility: Armor Tail\nLevel: 50\nEVs: 25 HP / 26 Def / 15 SpD\nBold Nature\n- Hyper Voice\n- Twin Beam\n- Trick Room\n- Shadow Ball\n\nKingambit @ Chople Berry\nAbility: Defiant\nLevel: 50\nEVs: 32 HP / 15 Atk / 19 SpD\nAdamant Nature\n- Kowtow Cleave\n- Iron Head\n- Sucker Punch\n- Low Kick\n\nCharizard @ Charizardite Y\nAbility: Blaze\nLevel: 50\nEVs: 18 HP / 19 Def / 6 SpA / 23 Spe\nTimid Nature\n- Protect\n- Heat Wave\n- Solar Beam\n- Ancient Power\n\nZoroark-Hisui @ Focus Sash\nAbility: Illusion\nLevel: 50\nEVs: 1 Def / 32 SpA / 1 SpD / 32 Spe\nTimid Nature\n- Snarl\n- Hyper Voice\n- Bitter Malice\n- Flamethrower\n\nGarchomp @ Sitrus Berry\nAbility: Rough Skin\nLevel: 50\nEVs: 17 HP / 2 Def / 15 SpD / 32 Spe\nJolly Nature\n- Breaking Swipe\n- Stomping Tantrum\n- Rock Slide\n- Protect\n\nAlcremie @ Choice Scarf\nAbility: Aroma Veil\nLevel: 50\nEVs: 31 HP / 3 Def / 32 Spe\nTimid Nature\n- Dazzling Gleam\n- Decorate\n- Charm\n- Mystical Fire\n"
+  },
+  {
+   "id": "2130078",
+   "title": "Untitled 105",
+   "members": [
+    "Wyrdeer",
+    "Empoleon",
+    "Zoroark-Hisui",
+    "Heatran",
+    "Rillaboom",
+    "Annihilape"
+   ],
+   "paste": "Wyrdeer @ Sitrus Berry\nAbility: Intimidate\nLevel: 50\nEVs: 32 HP / 9 Def / 25 SpD\nRelaxed Nature\n- Skill Swap\n- Helping Hand\n- Trick Room\n- Psyshield Bash\n\nEmpoleon @ Assault Vest\nAbility: Competitive\nLevel: 50\nEVs: 32 HP / 2 Def / 32 SpA\nModest Nature\n- Hydro Pump\n- Flash Cannon\n- Ice Beam\n- Vacuum Wave\n\nZoroark-Hisui @ Focus Sash\nAbility: Illusion\nLevel: 50\nEVs: 2 HP / 32 SpA / 32 Spe\nTimid Nature\n- Hyper Voice\n- Bitter Malice\n- Snarl\n- Will-O-Wisp\n\nHeatran @ Shuca Berry\nAbility: Flash Fire\nLevel: 50\nEVs: 32 HP / 2 Def / 32 SpA\nQuiet Nature\n- Heat Wave\n- Protect\n- Earth Power\n- Flash Cannon\n\nRillaboom @ Grassy Seed\nAbility: Grassy Surge\nLevel: 50\nEVs: 32 HP / 32 SpD / 2 Spe\nCareful Nature\n- Grassy Glide\n- Bulk Up\n- Wood Hammer\n- High Horsepower\n\nAnnihilape @ Leftovers\nAbility: Defiant\nLevel: 50\nEVs: 29 HP / 32 Atk / 5 Def\nAdamant Nature\n- Ice Punch\n- Rage Fist\n- Drain Punch\n- Stomping Tantrum\n"
+  }
+ ],
+ "theirs": [
+  {
+   "id": "t58",
+   "six": [
+    "Regidrago",
+    "Indeedee-F",
+    "Gardevoir",
+    "Talonflame",
+    "Terrakion",
+    "Gengar"
+   ],
+   "paste": "Regidrago @ Life Orb\nAbility: Dragon's Maw\nLevel: 50\nTimid Nature\n- Dragon Energy\n- Draco Meteor\n- Earth Power\n- Protect\n\nIndeedee-F @ Sitrus Berry\nAbility: Psychic Surge\nLevel: 50\nRelaxed Nature\n- Psychic\n- Helping Hand\n- Follow Me\n- Protect\n\nGardevoir @ Gardevoirite\nAbility: Synchronize\nLevel: 50\nTimid Nature\n- Hyper Voice\n- Expanding Force\n- Calm Mind\n- Protect\n\nTalonflame @ Expert Belt\nAbility: Gale Wings\nLevel: 50\nJolly Nature\n- Dual Wingbeat\n- Flare Blitz\n- Tailwind\n- Protect\n\nTerrakion @ Focus Sash\nAbility: Justified\nLevel: 50\nAdamant Nature\n- Close Combat\n- Rock Slide\n- High Horsepower\n- Protect\n\nGengar @ Gengarite\nAbility: Cursed Body\nLevel: 50\nTimid Nature\n- Sludge Bomb\n- Shadow Ball\n- Focus Blast\n- Protect\n",
+   "event": "Maddo's Cup #14 | 100€ for the Winner | Reg M-D",
+   "player": "adityaks",
+   "place": 1,
+   "date": "2026-12-12"
+  },
+  {
+   "id": "t66",
+   "six": [
+    "Charizard",
+    "Metagross",
+    "Regidrago",
+    "Sneasler",
+    "Indeedee-F",
+    "Whimsicott"
+   ],
+   "paste": "Charizard @ Charizardite Y\nAbility: Blaze\nLevel: 50\nModest Nature\n- Heat Wave\n- Weather Ball\n- Solar Beam\n- Protect\n\nMetagross @ Metagrossite\nAbility: Clear Body\nLevel: 50\nJolly Nature\n- Iron Head\n- Stomping Tantrum\n- Psychic Fangs\n- Protect\n\nRegidrago @ Life Orb\nAbility: Dragon's Maw\nLevel: 50\nTimid Nature\n- Dragon Energy\n- Earth Power\n- Draco Meteor\n- Protect\n\nSneasler @ Psychic Seed\nAbility: Unburden\nLevel: 50\nAdamant Nature\n- Close Combat\n- Rock Tomb\n- Dire Claw\n- Protect\n\nIndeedee-F @ Rocky Helmet\nAbility: Psychic Surge\nLevel: 50\nBold Nature\n- Psychic\n- Helping Hand\n- Follow Me\n- Protect\n\nWhimsicott @ Focus Sash\nAbility: Prankster\nLevel: 50\nTimid Nature\n- Moonblast\n- Tailwind\n- Encore\n- Protect\n",
+   "event": "Friday Fight Night 85! $50 Prize & Team Report M-D",
+   "player": "lpz",
+   "place": 1,
+   "date": "2026-12-11"
+  },
+  {
+   "id": "t262",
+   "six": [
+    "Sneasler",
+    "Rillaboom",
+    "Salamence",
+    "Heatran",
+    "Raichu",
+    "Primarina"
+   ],
+   "paste": "Sneasler @ White Herb\nAbility: Unburden\nLevel: 50\nAdamant Nature\n- Fake Out\n- Close Combat\n- Dire Claw\n- Protect\n\nRillaboom @ Assault Vest\nAbility: Grassy Surge\nLevel: 50\nAdamant Nature\n- Wood Hammer\n- Grassy Glide\n- Fake Out\n- High Horsepower\n\nSalamence @ Salamencite\nAbility: Intimidate\nLevel: 50\nTimid Nature\n- Protect\n- Hyper Voice\n- Draco Meteor\n- Tailwind\n\nHeatran @ Shuca Berry\nAbility: Flash Fire\nLevel: 50\nModest Nature\n- Magma Storm\n- Substitute\n- Earth Power\n- Protect\n\nRaichu @ Raichunite Y\nAbility: Lightning Rod\nLevel: 50\nTimid Nature\n- Protect\n- Zap Cannon\n- Focus Blast\n- Fake Out\n\nPrimarina @ Leftovers\nAbility: Liquid Voice\nLevel: 50\nModest Nature\n- Hyper Voice\n- Moonblast\n- Calm Mind\n- Protect\n",
+   "event": "Covert Cloak Champions #1",
+   "player": "lorcylovesyou",
+   "place": 1,
+   "date": "2026-12-04"
+  },
+  {
+   "id": "t0",
+   "six": [
+    "Swampert",
+    "Pelipper",
+    "Archaludon",
+    "Sinistcha",
+    "Staraptor",
+    "Gholdengo"
+   ],
+   "paste": "Swampert @ Swampertite\nAbility: Torrent\nLevel: 50\nAdamant Nature\n- Wave Crash\n- Earthquake\n- Ice Punch\n- Protect\n\nPelipper @ Sitrus Berry\nAbility: Drizzle\nLevel: 50\nBold Nature\n- Weather Ball\n- Hurricane\n- Tailwind\n- Protect\n\nArchaludon @ Assault Vest\nAbility: Stamina\nLevel: 50\nBold Nature\n- Flash Cannon\n- Electro Shot\n- Draco Meteor\n- Snarl\n\nSinistcha @ Rocky Helmet\nAbility: Hospitality\nLevel: 50\nBold Nature\n- Matcha Gotcha\n- Rage Powder\n- Trick Room\n- Protect\n\nStaraptor @ Staraptite\nAbility: Intimidate\nLevel: 50\nJolly Nature\n- Brave Bird\n- Close Combat\n- Tailwind\n- Protect\n\nGholdengo @ Life Orb\nAbility: Good as Gold\nLevel: 50\nTimid Nature\n- Make It Rain\n- Shadow Ball\n- Power Gem\n- Protect\n",
+   "event": "Talon's FIGHT CLUB #114 POKEMON CHAMPIONS REG M-D",
+   "player": "relentlessrogue",
+   "place": 1,
+   "date": "2026-12-18"
+  },
+  {
+   "id": "t219",
+   "six": [
+    "Raichu",
+    "Salamence",
+    "Rillaboom",
+    "Heatran",
+    "Sneasler",
+    "Basculegion"
+   ],
+   "paste": "Raichu @ Raichunite Y\nAbility: Lightning Rod\nLevel: 50\nTimid Nature\n- Zap Cannon\n- Focus Blast\n- Fake Out\n- Protect\n\nSalamence @ Salamencite\nAbility: Intimidate\nLevel: 50\nTimid Nature\n- Hyper Voice\n- Draco Meteor\n- Tailwind\n- Protect\n\nRillaboom @ Assault Vest\nAbility: Grassy Surge\nLevel: 50\nAdamant Nature\n- Wood Hammer\n- Grassy Glide\n- Fake Out\n- High Horsepower\n\nHeatran @ Life Orb\nAbility: Flash Fire\nLevel: 50\nModest Nature\n- Heat Wave\n- Flash Cannon\n- Earth Power\n- Protect\n\nSneasler @ Grassy Seed\nAbility: Unburden\nLevel: 50\nAdamant Nature\n- Dire Claw\n- Close Combat\n- Rock Slide\n- Protect\n\nBasculegion @ Choice Scarf\nAbility: Adaptability\nLevel: 50\nJolly Nature\n- Wave Crash\n- Last Respects\n- Aqua Jet\n- Flip Turn\n",
+   "event": "[$80] Donuts Grand Championship Qualifier #1",
+   "player": "shishio_ax",
+   "place": 1,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "t301",
+   "six": [
+    "Froslass",
+    "Latias",
+    "Regieleki",
+    "Sneasler",
+    "Heatran",
+    "Rillaboom"
+   ],
+   "paste": "Froslass @ Froslassite\nAbility: Cursed Body\nLevel: 50\nTimid Nature\n- Protect\n- Blizzard\n- Shadow Ball\n- Aurora Veil\n\nLatias @ Latiasite\nAbility: Levitate\nLevel: 50\nTimid Nature\n- Protect\n- Dragon Pulse\n- Mist Ball\n- Calm Mind\n\nRegieleki @ Focus Sash\nAbility: Transistor\nLevel: 50\nTimid Nature\n- Protect\n- Thunderbolt\n- Electroweb\n- Volt Switch\n\nSneasler @ Grassy Seed\nAbility: Unburden\nLevel: 50\nAdamant Nature\n- Protect\n- Close Combat\n- Gunk Shot\n- Acrobatics\n\nHeatran @ Shuca Berry\nAbility: Flash Fire\nLevel: 50\nModest Nature\n- Protect\n- Heat Wave\n- Flash Cannon\n- Earth Power\n\nRillaboom @ Assault Vest\nAbility: Grassy Surge\nLevel: 50\nAdamant Nature\n- Fake Out\n- Wood Hammer\n- High Horsepower\n- Grassy Glide\n",
+   "event": "Friday Fight Night 84! $50 Prize & Team Report M-D",
+   "player": "trashstarqueen",
+   "place": 1,
+   "date": "2026-12-04"
+  },
+  {
+   "id": "t155",
+   "six": [
+    "Rillaboom",
+    "Heatran",
+    "Sneasler",
+    "Garchomp",
+    "Ninetales-Alola",
+    "Milotic"
+   ],
+   "paste": "Rillaboom @ Assault Vest\nAbility: Grassy Surge\nLevel: 50\nAdamant Nature\n- Grassy Glide\n- Fake Out\n- Wood Hammer\n- U-turn\n\nHeatran @ Heatranite\nAbility: Flash Fire\nLevel: 50\nModest Nature\n- Earth Power\n- Heat Wave\n- Protect\n- Magma Storm\n\nSneasler @ Grassy Seed\nAbility: Unburden\nLevel: 50\nAdamant Nature\n- Close Combat\n- Protect\n- Gunk Shot\n- Fake Out\n\nGarchomp @ Choice Scarf\nAbility: Rough Skin\nLevel: 50\nAdamant Nature\n- Dragon Claw\n- Rock Slide\n- Stomping Tantrum\n- Rock Tomb\n\nNinetales-Alola @ Light Clay\nAbility: Snow Warning\nLevel: 50\nTimid Nature\n- Blizzard\n- Aurora Veil\n- Protect\n- Encore\n\nMilotic @ Leftovers\nAbility: Competitive\nLevel: 50\nCalm Nature\n- Protect\n- Coil\n- Muddy Water\n- Hypnosis\n",
+   "event": "Amyverse VGC Champions Arena #22 ❤️ Cash Prize!",
+   "player": "mlgreen",
+   "place": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "id": "t42",
+   "six": [
+    "Heatran",
+    "Floette-Eternal",
+    "Regieleki",
+    "Staraptor",
+    "Basculegion",
+    "Regidrago"
+   ],
+   "paste": "Heatran @ Life Orb\nAbility: Flash Fire\nLevel: 50\nModest Nature\n- Earth Power\n- Heat Wave\n- Flash Cannon\n- Protect\n\nFloette-Eternal @ Floettite\nAbility: Flower Veil\nLevel: 50\nTimid Nature\n- Dazzling Gleam\n- Protect\n- Light of Ruin\n- Moonblast\n\nRegieleki @ Magnet\nAbility: Transistor\nLevel: 50\nTimid Nature\n- Electroweb\n- Protect\n- Thunder Cage\n- Light Screen\n\nStaraptor @ Staraptite\nAbility: Intimidate\nLevel: 50\nJolly Nature\n- Protect\n- Tailwind\n- Brave Bird\n- Close Combat\n\nBasculegion @ Focus Sash\nAbility: Adaptability\nLevel: 50\nJolly Nature\n- Liquidation\n- Aqua Jet\n- Protect\n- Last Respects\n\nRegidrago @ Dragon Fang\nAbility: Dragon's Maw\nLevel: 50\nModest Nature\n- Dragon Energy\n- Earth Power\n- Protect\n- Draco Meteor\n",
+   "event": "🏆 METAVGC ARENA #7 | REG M-D | $10 🏆",
+   "player": "aerxdri",
+   "place": 1,
+   "date": "2026-12-12"
+  },
+  {
+   "id": "t82",
+   "six": [
+    "Registeel",
+    "Regice",
+    "Regidrago",
+    "Regieleki",
+    "Audino",
+    "Incineroar"
+   ],
+   "paste": "Registeel @ Leftovers\nAbility: Clear Body\nLevel: 50\nImpish Nature\n- Iron Defense\n- Body Press\n- Heavy Slam\n- Protect\n\nRegice @ Assault Vest\nAbility: Clear Body\nLevel: 50\nModest Nature\n- Icy Wind\n- Ice Beam\n- Thunderbolt\n- Mirror Coat\n\nRegidrago @ Dragon Fang\nAbility: Dragon's Maw\nLevel: 50\nModest Nature\n- Dragon Energy\n- Draco Meteor\n- Earth Power\n- Protect\n\nRegieleki @ Focus Sash\nAbility: Transistor\nLevel: 50\nModest Nature\n- Protect\n- Thunderbolt\n- Volt Switch\n- Electroweb\n\nAudino @ Audinite\nAbility: Regenerator\nLevel: 50\nSassy Nature\n- Life Dew\n- Trick Room\n- Yawn\n- Protect\n\nIncineroar @ Sitrus Berry\nAbility: Intimidate\nLevel: 50\nRelaxed Nature\n- Fake Out\n- Parting Shot\n- Flare Blitz\n- Snarl\n",
+   "event": "Talon's FIGHT CLUB #113 POKEMON CHAMPIONS REG M-D",
+   "player": "drinsanity211",
+   "place": 1,
+   "date": "2026-12-11"
+  },
+  {
+   "id": "t17",
+   "six": [
+    "Pelipper",
+    "Venusaur",
+    "Archaludon",
+    "Charizard",
+    "Grimmsnarl",
+    "Swampert"
+   ],
+   "paste": "Pelipper @ Sitrus Berry\nAbility: Drizzle\nLevel: 50\nModest Nature\n- Weather Ball\n- Hurricane\n- Tailwind\n- Wide Guard\n\nVenusaur @ Leftovers\nAbility: Chlorophyll\nLevel: 50\nCalm Nature\n- Sleep Powder\n- Sludge Bomb\n- Leech Seed\n- Protect\n\nArchaludon @ Assault Vest\nAbility: Stamina\nLevel: 50\nBold Nature\n- Dragon Pulse\n- Electro Shot\n- Aura Sphere\n- Snarl\n\nCharizard @ Charizardite Y\nAbility: Blaze\nLevel: 50\nModest Nature\n- Heat Wave\n- Weather Ball\n- Solar Beam\n- Protect\n\nGrimmsnarl @ Light Clay\nAbility: Prankster\nLevel: 50\nImpish Nature\n- Spirit Break\n- Parting Shot\n- Reflect\n- Light Screen\n\nSwampert @ Swampertite\nAbility: Swift Swim\nLevel: 50\nAdamant Nature\n- Wave Crash\n- High Horsepower\n- Ice Punch\n- Protect\n",
+   "event": "Alpensee Tour (Reg M-D) #88",
+   "player": "arzcher",
+   "place": 1,
+   "date": "2026-12-16"
+  },
+  {
+   "id": "t117",
+   "six": [
+    "Whimsicott",
+    "Regidrago",
+    "Gholdengo",
+    "Rillaboom",
+    "Charizard",
+    "Sneasler"
+   ],
+   "paste": "Whimsicott @ Focus Sash\nAbility: Prankster\nLevel: 50\nTimid Nature\n- Moonblast\n- Tailwind\n- Encore\n- Protect\n\nRegidrago @ Life Orb\nAbility: Dragon's Maw\nLevel: 50\nTimid Nature\n- Dragon Energy\n- Earth Power\n- Draco Meteor\n- Protect\n\nGholdengo @ Choice Specs\nAbility: Good as Gold\nLevel: 50\nModest Nature\n- Make It Rain\n- Shadow Ball\n- Power Gem\n- Trick\n\nRillaboom @ Assault Vest\nAbility: Grassy Surge\nLevel: 50\nAdamant Nature\n- Wood Hammer\n- High Horsepower\n- Grassy Glide\n- Fake Out\n\nCharizard @ Charizardite Y\nAbility: Blaze\nLevel: 50\nModest Nature\n- Heat Wave\n- Scorching Sands\n- Weather Ball\n- Protect\n\nSneasler @ White Herb\nAbility: Unburden\nLevel: 50\nAdamant Nature\n- Close Combat\n- Gunk Shot\n- Rock Tomb\n- Protect\n",
+   "event": "Alpensee Tour (Reg M-D) #87",
+   "player": "zerkomvgc",
+   "place": 1,
+   "date": "2026-12-09"
+  },
+  {
+   "id": "t138",
+   "six": [
+    "Basculegion",
+    "Pelipper",
+    "Archaludon",
+    "Golisopod",
+    "Raichu",
+    "Sneasler"
+   ],
+   "paste": "Basculegion @ Choice Band\nAbility: Swift Swim\nLevel: 50\nJolly Nature\n- Aqua Jet\n- Flip Turn\n- Wave Crash\n- Last Respects\n\nPelipper @ Damp Rock\nAbility: Drizzle\nLevel: 50\nBold Nature\n- Weather Ball\n- Hurricane\n- Wide Guard\n- Tailwind\n\nArchaludon @ Assault Vest\nAbility: Stamina\nLevel: 50\nCalm Nature\n- Electro Shot\n- Dragon Pulse\n- Snarl\n- Flash Cannon\n\nGolisopod @ Golisopite\nAbility: Emergency Exit\nLevel: 50\nAdamant Nature\n- Protect\n- Iron Head\n- Leech Life\n- Sucker Punch\n\nRaichu @ Raichunite X\nAbility: Lightning Rod\nLevel: 50\nJolly Nature\n- Fake Out\n- Volt Switch\n- Volt Tackle\n- Rain Dance\n\nSneasler @ Electric Seed\nAbility: Unburden\nLevel: 50\nAdamant Nature\n- Protect\n- Swords Dance\n- Close Combat\n- Dire Claw\n",
+   "event": "Beans VGC! #7 M-D 2x Shiny 2x Legendary Prizes",
+   "player": "twexxx",
+   "place": 1,
+   "date": "2026-12-08"
+  },
+  {
+   "id": "t318",
+   "six": [
+    "Regieleki",
+    "Garchomp",
+    "Froslass",
+    "Sneasler",
+    "Rillaboom",
+    "Heatran"
+   ],
+   "paste": "Regieleki @ Life Orb\nAbility: Transistor\nLevel: 50\nModest Nature\n- Volt Switch\n- Thunderbolt\n- Electroweb\n- Protect\n\nGarchomp @ Choice Scarf\nAbility: Rough Skin\nLevel: 50\nJolly Nature\n- Stomping Tantrum\n- Rock Slide\n- Dragon Claw\n- Poison Jab\n\nFroslass @ Froslassite\nAbility: Cursed Body\nLevel: 50\nTimid Nature\n- Blizzard\n- Shadow Ball\n- Aurora Veil\n- Protect\n\nSneasler @ Grassy Seed\nAbility: Unburden\nLevel: 50\nAdamant Nature\n- Rock Tomb\n- Dire Claw\n- Close Combat\n- Fake Out\n\nRillaboom @ Assault Vest\nAbility: Grassy Surge\nLevel: 50\nAdamant Nature\n- Fake Out\n- Grassy Glide\n- Wood Hammer\n- High Horsepower\n\nHeatran @ Leftovers\nAbility: Flash Fire\nLevel: 50\nModest Nature\n- Heat Wave\n- Protect\n- Substitute\n- Earth Power\n",
+   "event": "🍋Sitrus-Series🍋|Champions-MD|#85",
+   "player": "yamhvgc",
+   "place": 1,
+   "date": "2026-12-02"
+  },
+  {
+   "id": "t331",
+   "six": [
+    "Regirock",
+    "Rillaboom",
+    "Floette-Eternal",
+    "Incineroar",
+    "Basculegion",
+    "Raichu"
+   ],
+   "paste": "Regirock @ Grassy Seed\nAbility: Clear Body\nLevel: 50\nImpish Nature\n- Rock Slide\n- Body Press\n- Protect\n- Iron Defense\n\nRillaboom @ Assault Vest\nAbility: Grassy Surge\nLevel: 50\nAdamant Nature\n- Fake Out\n- U-turn\n- Grassy Glide\n- Wood Hammer\n\nFloette-Eternal @ Floettite\nAbility: Flower Veil\nLevel: 50\nModest Nature\n- Moonblast\n- Draining Kiss\n- Calm Mind\n- Protect\n\nIncineroar @ Sitrus Berry\nAbility: Intimidate\nLevel: 50\nCareful Nature\n- Parting Shot\n- Fake Out\n- Throat Chop\n- Flare Blitz\n\nBasculegion @ Focus Sash\nAbility: Adaptability\nLevel: 50\nAdamant Nature\n- Last Respects\n- Liquidation\n- Aqua Jet\n- Protect\n\nRaichu @ Raichunite Y\nAbility: Lightning Rod\nLevel: 50\nTimid Nature\n- Zap Cannon\n- Fake Out\n- Focus Blast\n- Protect\n",
+   "event": "Alpensee Tour (Reg M-D) #86",
+   "player": "magic_rana",
+   "place": 1,
+   "date": "2026-12-02"
+  },
+  {
+   "id": "t187",
+   "six": [
+    "Rillaboom",
+    "Regieleki",
+    "Basculegion",
+    "Farigiraf",
+    "Camerupt",
+    "Floette-Eternal"
+   ],
+   "paste": "Rillaboom @ Assault Vest\nAbility: Grassy Surge\nLevel: 50\nAdamant Nature\n- Fake Out\n- Grassy Glide\n- Wood Hammer\n- High Horsepower\n\nRegieleki @ Magnet\nAbility: Transistor\nLevel: 50\nModest Nature\n- Thunderbolt\n- Electroweb\n- Protect\n- Volt Switch\n\nBasculegion @ Life Orb\nAbility: Adaptability\nLevel: 50\nAdamant Nature\n- Wave Crash\n- Last Respects\n- Protect\n- Aqua Jet\n\nFarigiraf @ Sitrus Berry\nAbility: Armor Tail\nLevel: 50\nSassy Nature\n- Psychic\n- Protect\n- Trick Room\n- Helping Hand\n\nCamerupt @ Cameruptite\nAbility: Solid Rock\nLevel: 50\nQuiet Nature\n- Heat Wave\n- Earth Power\n- Ancient Power\n- Protect\n\nFloette-Eternal @ Floettite\nAbility: Flower Veil\nLevel: 50\nModest Nature\n- Moonblast\n- Dazzling Gleam\n- Calm Mind\n- Protect\n",
+   "event": "⚔️Torre Lotta Cup #5⚔️ 🏆50€ Amazon Gift Cards🏆",
+   "player": "evan_santos",
+   "place": 1,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "t171",
+   "six": [
+    "Froslass",
+    "Heatran",
+    "Rillaboom",
+    "Basculegion",
+    "Staraptor",
+    "Kingambit"
+   ],
+   "paste": "Froslass @ Froslassite\nAbility: Cursed Body\nLevel: 50\nTimid Nature\n- Blizzard\n- Shadow Ball\n- Aurora Veil\n- Protect\n\nHeatran @ Shuca Berry\nAbility: Flash Fire\nLevel: 50\nModest Nature\n- Heat Wave\n- Flash Cannon\n- Earth Power\n- Protect\n\nRillaboom @ Miracle Seed\nAbility: Grassy Surge\nLevel: 50\nAdamant Nature\n- Fake Out\n- Wood Hammer\n- Grassy Glide\n- High Horsepower\n\nBasculegion @ Choice Scarf\nAbility: Adaptability\nLevel: 50\nJolly Nature\n- Wave Crash\n- Last Respects\n- Aqua Jet\n- Flip Turn\n\nStaraptor @ Staraptite\nAbility: Intimidate\nLevel: 50\nJolly Nature\n- Close Combat\n- Brave Bird\n- Tailwind\n- Protect\n\nKingambit @ Assault Vest\nAbility: Defiant\nLevel: 50\nAdamant Nature\n- Kowtow Cleave\n- Sucker Punch\n- Iron Head\n- Low Kick\n",
+   "event": "🏆 METAVGC ARENA #6 | REG M-D | $10 🏆",
+   "player": "gabeeel",
+   "place": 1,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "t118",
+   "six": [
+    "Armarouge",
+    "Primarina",
+    "Indeedee-F",
+    "Dondozo",
+    "Tatsugiri",
+    "Beedrill"
+   ],
+   "paste": "Armarouge @ Weakness Policy\nAbility: Weak Armor\nLevel: 50\nTimid Nature\n- Heat Wave\n- Expanding Force\n- Stored Power\n- Protect\n\nPrimarina @ Assault Vest\nAbility: Liquid Voice\nLevel: 50\nModest Nature\n- Hyper Voice\n- Dazzling Gleam\n- Energy Ball\n- Aqua Jet\n\nIndeedee-F @ Sitrus Berry\nAbility: Psychic Surge\nLevel: 50\nBold Nature\n- Psychic\n- Follow Me\n- Helping Hand\n- Trick Room\n\nDondozo @ Leftovers\nAbility: Unaware\nLevel: 50\nAdamant Nature\n- Wave Crash\n- Order Up\n- Earthquake\n- Protect\n\nTatsugiri @ Tatsugirinite\nAbility: Commander\nLevel: 50\nModest Nature\n- Muddy Water\n- Dragon Pulse\n- Draco Meteor\n- Protect\n\nBeedrill @ Beedrillite\nAbility: Sniper\nLevel: 50\nAdamant Nature\n- Poison Jab\n- U-turn\n- Drill Run\n- Protect\n",
+   "event": "Alpensee Tour (Reg M-D) #87",
+   "player": "tenki",
+   "place": 2,
+   "date": "2026-12-09"
+  },
+  {
+   "id": "t59",
+   "six": [
+    "Floette-Eternal",
+    "Incineroar",
+    "Delphox",
+    "Sinistcha",
+    "Indeedee-F",
+    "Garchomp"
+   ],
+   "paste": "Floette-Eternal @ Floettite\nAbility: Flower Veil\nLevel: 50\nModest Nature\n- Moonblast\n- Draining Kiss\n- Calm Mind\n- Protect\n\nIncineroar @ Sitrus Berry\nAbility: Intimidate\nLevel: 50\nCareful Nature\n- Fake Out\n- Throat Chop\n- Flare Blitz\n- Parting Shot\n\nDelphox @ Delphoxite\nAbility: Blaze\nLevel: 50\nTimid Nature\n- Heat Wave\n- Psyshock\n- Nasty Plot\n- Protect\n\nSinistcha @ Occa Berry\nAbility: Hospitality\nLevel: 50\nBold Nature\n- Matcha Gotcha\n- Rage Powder\n- Life Dew\n- Protect\n\nIndeedee-F @ Rocky Helmet\nAbility: Psychic Surge\nLevel: 50\nBold Nature\n- Follow Me\n- Psychic\n- Helping Hand\n- Sing\n\nGarchomp @ Choice Scarf\nAbility: Rough Skin\nLevel: 50\nAdamant Nature\n- Earthquake\n- Dragon Claw\n- Rock Slide\n- Stomping Tantrum\n",
+   "event": "Maddo's Cup #14 | 100€ for the Winner | Reg M-D",
+   "player": "paghy",
+   "place": 2,
+   "date": "2026-12-12"
+  },
+  {
+   "id": "t263",
+   "six": [
+    "Floette-Eternal",
+    "Incineroar",
+    "Rillaboom",
+    "Basculegion",
+    "Raichu",
+    "Heatran"
+   ],
+   "paste": "Floette-Eternal @ Floettite\nAbility: Flower Veil\nLevel: 50\nModest Nature\n- Protect\n- Draining Kiss\n- Dazzling Gleam\n- Calm Mind\n\nIncineroar @ Sitrus Berry\nAbility: Intimidate\nLevel: 50\nCareful Nature\n- Fake Out\n- Flare Blitz\n- Throat Chop\n- Parting Shot\n\nRillaboom @ Assault Vest\nAbility: Grassy Surge\nLevel: 50\nAdamant Nature\n- Fake Out\n- Wood Hammer\n- Grassy Glide\n- U-turn\n\nBasculegion @ Choice Scarf\nAbility: Adaptability\nLevel: 50\nJolly Nature\n- Wave Crash\n- Last Respects\n- Flip Turn\n- Soak\n\nRaichu @ Raichunite Y\nAbility: Lightning Rod\nLevel: 50\nTimid Nature\n- Protect\n- Zap Cannon\n- Focus Blast\n- Fake Out\n\nHeatran @ Leftovers\nAbility: Flash Fire\nLevel: 50\nModest Nature\n- Protect\n- Magma Storm\n- Earth Power\n- Substitute\n",
+   "event": "Covert Cloak Champions #1",
+   "player": "alexshyness",
+   "place": 2,
+   "date": "2026-12-04"
+  },
+  {
+   "id": "t319",
+   "six": [
+    "Regidrago",
+    "Typhlosion-Hisui",
+    "Glimmora",
+    "Primarina",
+    "Whimsicott",
+    "Tsareena"
+   ],
+   "paste": "Regidrago @ Life Orb\nAbility: Dragon's Maw\nLevel: 50\nTimid Nature\n- Dragon Energy\n- Draco Meteor\n- Earth Power\n- Protect\n\nTyphlosion-Hisui @ Choice Specs\nAbility: Blaze\nLevel: 50\nTimid Nature\n- Eruption\n- Shadow Ball\n- Fire Blast\n- Focus Blast\n\nGlimmora @ Glimmoranite\nAbility: Toxic Debris\nLevel: 50\nModest Nature\n- Sludge Bomb\n- Power Gem\n- Earth Power\n- Spiky Shield\n\nPrimarina @ Sitrus Berry\nAbility: Liquid Voice\nLevel: 50\nModest Nature\n- Hyper Voice\n- Moonblast\n- Haze\n- Protect\n\nWhimsicott @ Focus Sash\nAbility: Prankster\nLevel: 50\nTimid Nature\n- Moonblast\n- Tailwind\n- Sunny Day\n- Protect\n\nTsareena @ Choice Scarf\nAbility: Queenly Majesty\nLevel: 50\nJolly Nature\n- Power Whip\n- Triple Axel\n- Low Sweep\n- Zen Headbutt\n",
+   "event": "🍋Sitrus-Series🍋|Champions-MD|#85",
+   "player": "sopheon",
+   "place": 2,
+   "date": "2026-12-02"
+  }
+ ]
+}
