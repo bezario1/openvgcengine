@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """One of the owner's teams against every opponent in scout/input.json, through the team-preview advisor.
 
-  python scout/run.py --mine <team id> --out scout/out/<id>.json [--games N] [--k K]
+  python scout/run.py --mine <team id> --out scout/out/<id>.json [--shard I/N] [--games N] [--k K] [--budget-min M]
 
 Each answer keeps the safest bring (the best against their worst answer) and the bring best against what they're
 predicted to bring, each with the model's win chance (vs_predicted). An opponent that fails is skipped and logged.
@@ -37,6 +37,7 @@ def main():
     ap.add_argument("--games", type=int, default=96)
     ap.add_argument("--k", type=int, default=5)
     ap.add_argument("--budget-min", type=float, default=320.0)
+    ap.add_argument("--shard", default="0/1", help="I/N: only every N-th opponent, starting at the I-th")
     ap.add_argument("--cmd", default=f"{shlex.quote(sys.executable)} {shlex.quote(str(ROOT / 'suite' / 'vgc_suite' / 'cli.py'))}")
     a = ap.parse_args()
     inp = json.loads(Path(a.input).read_text(encoding="utf8"))
@@ -52,7 +53,8 @@ def main():
         tmp = Path(tmp)
         mf = tmp / "mine.txt"
         mf.write_text(mine["paste"], encoding="utf8")
-        for t in inp["theirs"]:
+        si, sn = (int(x) for x in a.shard.split("/"))
+        for t in inp["theirs"][si::sn]:
             if time.time() - t0 + longest > a.budget_min * 60:
                 print(f"{a.mine}: stopping at the time budget ({a.budget_min:g} min) before {t['id']}", flush=True)
                 break
@@ -73,7 +75,7 @@ def main():
             save()
             print(f"{a.mine} vs {t['id']}: {took:.0f} s", flush=True)
     save()
-    print(f"{a.mine}: {len(out)} of {len(inp['theirs'])} answered")
+    print(f"{a.mine} ({a.shard}): {len(out)} of {len(inp['theirs'][si::sn])} answered")
 
 
 if __name__ == "__main__":

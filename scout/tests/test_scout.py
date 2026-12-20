@@ -94,6 +94,22 @@ class TestScout(unittest.TestCase):
             o = json.loads(out.read_text())
             self.assertTrue(len(o["res"]) >= 2, len(o["res"]))
 
+    def test_shards_split_the_opponents(self):
+        with tempfile.TemporaryDirectory() as t:
+            d = Path(t)
+            make_input(d)
+            seen = []
+            for i in range(3):
+                out = d / "out" / f"m1-{i}.json"
+                p = subprocess.run([sys.executable, str(SCOUT / "run.py"), "--input", str(d / "input.json"), "--mine", "m1",
+                                    "--out", str(out), "--shard", f"{i}/3", "--cmd", f"{sys.executable} {d / 'stub.py'}"],
+                                   capture_output=True, text=True)
+                self.assertEqual(p.returncode, 0, p.stderr)
+                keys = list(json.loads(out.read_text())["res"])
+                self.assertTrue(6 <= len(keys) <= 7, keys)
+                seen += keys
+            self.assertEqual(sorted(seen), sorted(f"m1|t{i}" for i in range(20)))
+
     def test_join(self):
         with tempfile.TemporaryDirectory() as t:
             d = Path(t)
