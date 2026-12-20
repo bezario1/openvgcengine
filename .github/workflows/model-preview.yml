@@ -1,0 +1,87 @@
+# Model says: the owner's six Showdown teams against the top 20 Regulation M-D tournament teams, through the
+# team-preview advisor, once a week. The rotom app's weekly task writes scout/input.json (that push starts this);
+# the results go to scout/results.json, which the app's daily refresh reads. See scout/README.md.
+name: Model says (team preview)
+
+on:
+  push:
+    branches: [main]
+    paths: [scout/input.json]
+  workflow_dispatch:
+    inputs:
+      games:
+        description: self-play games per matrix cell
+        default: "96"
+      k:
+        description: options per side in the payoff matrix
+        default: "5"
+
+concurrency:
+  group: model-preview
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      teams: ${{ steps.t.outputs.teams }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: t
+        run: echo "teams=$(python3 -c 'import json;print(json.dumps([t["id"] for t in json.load(open("scout/input.json"))["mine"]]))')" >> "$GITHUB_OUTPUT"
+
+  run:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        team: ${{ fromJson(needs.plan.outputs.teams) }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            target
+          key: cargo-${{ hashFiles('Cargo.lock', 'rust-toolchain.toml') }}
+      - run: bash scout/setup_ci.sh
+      - run: python scout/run.py --mine "${{ matrix.team }}" --out "scout/out/${{ matrix.team }}.json" --games "${{ inputs.games || '96' }}" --k "${{ inputs.k || '5' }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: out-${{ matrix.team }}
+          path: scout/out/${{ matrix.team }}.json
+          if-no-files-found: ignore
+
+  join:
+    needs: run
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: scout/out
+          pattern: out-*
+          merge-multiple: true
+      - run: python3 scout/join.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scout/results.json
+          git commit -m "Model says: team preview results" || exit 0
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
