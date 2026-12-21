@@ -3,6 +3,7 @@
  "week": "2026-12-20",
  "hash": "a9e371cbe2a9",
  "model": "ckpt_75000.pt",
+ "release": "v0.3.5",
  "res": {
   "2129845|t58": {
    "safest": {
