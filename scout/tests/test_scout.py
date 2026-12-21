@@ -117,11 +117,11 @@ class TestScout(unittest.TestCase):
             run(d, "m1"), run(d, "m2")
             res = d / "results.json"
             p = subprocess.run([sys.executable, str(SCOUT / "join.py"), "--input", str(d / "input.json"), "--outdir", str(d / "out"),
-                                "--results", str(res)], capture_output=True, text=True)
+                                "--results", str(res), "--release", "v9.9.9"], capture_output=True, text=True)
             self.assertEqual(p.returncode, 0, p.stderr)
             r = json.loads(res.read_text())
             self.assertEqual(len(r["res"]), 40)
-            self.assertEqual((r["week"], r["hash"], r["model"]), ("2026-12-20", "h1", "ckpt_stub.pt"))
+            self.assertEqual((r["week"], r["hash"], r["model"], r["release"]), ("2026-12-20", "h1", "ckpt_stub.pt", "v9.9.9"))
             self.assertTrue(r["updated"])
 
 

@@ -16,7 +16,7 @@ log "Engine"
 python -m pip install -q --force-reinstall target/wheels/vgc_engine-*.whl
 
 log "Model files from the newest release"
-TAG=$(gh release view --repo HibikiDev/openVGCengine --json tagName -q .tagName)
+TAG=${MODEL_TAG:-$(gh release view --repo HibikiDev/openVGCengine --json tagName -q .tagName)}
 ASSET=$(gh release view "$TAG" --repo HibikiDev/openVGCengine --json assets -q '.assets[].name' | grep -i 'model' | grep -i '\.zip$' | head -1 || true)
 mkdir -p .cache/models
 if [ -n "$ASSET" ]; then
