@@ -17,6 +17,7 @@
     "storage": "32gb"
   },
   "postCreateCommand": "bash .devcontainer/setup.sh",
+  "postStartCommand": "bash .devcontainer/start.sh --boot",
   "postAttachCommand": "bash .devcontainer/start.sh",
   "forwardPorts": [
     8765,
